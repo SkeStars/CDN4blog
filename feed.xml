@@ -11,7 +11,40 @@
         <email>zzxworld@163.com</email>
         <uri>https://www.zzxworld.com</uri>
     </author>
-    <updated>2026-11-29T00:00:35+08:00</updated>
+    <updated>2026-11-29T04:03:21+08:00</updated>
+        <entry>
+        <title>26年11月记</title>
+        <id>184745</id>
+        <link href="https://www.haoyu233.com/2711.html?utm_source=blogfinder" />
+        <published>2026-11-29T02:06:56+08:00</published>
+        <author>
+            <name>小改学习志</name>
+            <uri>https://www.haoyu233.com</uri>
+        </author>
+        <summary type="text"><![CDATA[26年11月记]]></summary>
+    </entry>
+        <entry>
+        <title>难于自立，支以制援</title>
+        <id>184744</id>
+        <link href="https://ttio.cc/note/japan/medical-support?utm_source=blogfinder" />
+        <published>2026-11-29T00:41:31+08:00</published>
+        <author>
+            <name>記緒漂流</name>
+            <uri>https://ttio.cc</uri>
+        </author>
+        <summary type="text"><![CDATA[难于自立，支以制援]]></summary>
+    </entry>
+        <entry>
+        <title>浪潮之中 - 旧“叙事”逐渐破碎，而新的还没形成这一过程中的一些感触</title>
+        <id>184742</id>
+        <link href="https://saltfish.vip/index.php/archives/72/?utm_source=blogfinder" />
+        <published>2026-11-28T23:24:00+08:00</published>
+        <author>
+            <name>羡渔笔记</name>
+            <uri>https://saltfish.vip</uri>
+        </author>
+        <summary type="text"><![CDATA[浪潮之中 - 旧“叙事”逐渐破碎，而新的还没形成这一过程中的一些感触]]></summary>
+    </entry>
         <entry>
         <title>【也闲谈·第五季·第八回】一味追求合群是荒唐的</title>
         <id>184736</id>
@@ -33,6 +66,17 @@
             <uri>https://xiluluke.com</uri>
         </author>
         <summary type="text"><![CDATA[公众号带货，卖了六本书]]></summary>
+    </entry>
+        <entry>
+        <title>古建无言，科第流芳 —— 走进东阳卢宅</title>
+        <id>184746</id>
+        <link href="https://jiangcl.com/5187?utm_source=blogfinder" />
+        <published>2026-11-28T21:38:12+08:00</published>
+        <author>
+            <name>蒙需</name>
+            <uri>https://jiangcl.com/</uri>
+        </author>
+        <summary type="text"><![CDATA[古建无言，科第流芳 —— 走进东阳卢宅]]></summary>
     </entry>
         <entry>
         <title>突然做出我的第一条视频</title>
@@ -407,6 +451,17 @@
             <uri>https://www.huluohu.com</uri>
         </author>
         <summary type="text"><![CDATA[🔐 Cryptomator：文件上传网盘前先在本地加密，桌面版免费]]></summary>
+    </entry>
+        <entry>
+        <title>《影之刃零》拾遗</title>
+        <id>184740</id>
+        <link href="https://frostming.com/posts/2026/blade-zero/?utm_source=blogfinder" />
+        <published>2026-11-28T08:00:00+08:00</published>
+        <author>
+            <name>Frost&#039;s Blog</name>
+            <uri>https://frostming.com</uri>
+        </author>
+        <summary type="text"><![CDATA[《影之刃零》拾遗]]></summary>
     </entry>
         <entry>
         <title>什么样的博文URL美化是最好的？</title>
@@ -1837,38 +1892,5 @@
             <uri>https://innei.in</uri>
         </author>
         <summary type="text"><![CDATA[多轮对话的只追加上下文拼装：DeepSeek 96.2% KV Cache 命中与分层记忆设计]]></summary>
-    </entry>
-        <entry>
-        <title>基于SolidworksMCP实现Solidworks AI工作流</title>
-        <id>184469</id>
-        <link href="https://loneapex.cn/archives/6079?utm_source=blogfinder" />
-        <published>2026-11-26T00:24:17+08:00</published>
-        <author>
-            <name>Mimosa 的小屋</name>
-            <uri>https://loneapex.cn</uri>
-        </author>
-        <summary type="text"><![CDATA[基于SolidworksMCP实现Solidworks AI工作流]]></summary>
-    </entry>
-        <entry>
-        <title>选择？</title>
-        <id>184466</id>
-        <link href="https://baipin.pw/life/choiceask.html?utm_source=blogfinder" />
-        <published>2026-11-26T00:22:21+08:00</published>
-        <author>
-            <name>百品博客</name>
-            <uri>https://baipin.pw</uri>
-        </author>
-        <summary type="text"><![CDATA[选择？]]></summary>
-    </entry>
-        <entry>
-        <title>阅读 | 向加泰罗尼亚致敬</title>
-        <id>184738</id>
-        <link href="https://mysubi.com/9787532793242/?utm_source=blogfinder" />
-        <published>2026-11-26T00:14:33+08:00</published>
-        <author>
-            <name>苏比的人间观察</name>
-            <uri>https://mysubi.com</uri>
-        </author>
-        <summary type="text"><![CDATA[阅读 | 向加泰罗尼亚致敬]]></summary>
     </entry>
     </feed>
