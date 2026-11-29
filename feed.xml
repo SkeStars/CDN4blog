@@ -11,7 +11,18 @@
         <email>zzxworld@163.com</email>
         <uri>https://www.zzxworld.com</uri>
     </author>
-    <updated>2026-11-30T00:00:45+08:00</updated>
+    <updated>2026-11-30T07:00:21+08:00</updated>
+        <entry>
+        <title>[安全周报] 爆破攻击已用上后量子 | Nginx 又双叒发版 | WP 供应链后门 | 蜜罐捕获黑名单（2026年11月30日）</title>
+        <id>184824</id>
+        <link href="https://www.paddysun.top/archives/5706?utm_source=blogfinder" />
+        <published>2026-11-30T00:28:50+08:00</published>
+        <author>
+            <name>Under the Sun with Paddy</name>
+            <uri>https://www.paddysun.top</uri>
+        </author>
+        <summary type="text"><![CDATA[[安全周报] 爆破攻击已用上后量子 | Nginx 又双叒发版 | WP 供应链后门 | 蜜罐捕获黑名单（2026年11月30日）]]></summary>
+    </entry>
         <entry>
         <title>Ioito Romatı Fonxan 又一套羅馬字方案</title>
         <id>184804</id>
@@ -44,6 +55,17 @@
             <uri>https://blog.liseezn.top</uri>
         </author>
         <summary type="text"><![CDATA[在 1Panel 跑 Keycloak：一键部署、Compose 编排与 HTTPS 踩坑记录]]></summary>
+    </entry>
+        <entry>
+        <title>MazeSec靶场-sshhole</title>
+        <id>184821</id>
+        <link href="https://blog.sky233.top/posts/45fe697?utm_source=blogfinder" />
+        <published>2026-11-29T22:33:03+08:00</published>
+        <author>
+            <name>YaloisBlog</name>
+            <uri>https://blog.sky233.top</uri>
+        </author>
+        <summary type="text"><![CDATA[MazeSec靶场-sshhole]]></summary>
     </entry>
         <entry>
         <title>重新拿起笔，还是一如既往地舒服</title>
@@ -90,6 +112,28 @@
         <summary type="text"><![CDATA[乘兴而来]]></summary>
     </entry>
         <entry>
+        <title>新的博客上线啦</title>
+        <id>184820</id>
+        <link href="https://ztgdblog.icu/2026/11/29/1726/?utm_source=blogfinder" />
+        <published>2026-11-29T19:51:24+08:00</published>
+        <author>
+            <name>ZTGD 的小窝</name>
+            <uri>https://ztgdblog.icu</uri>
+        </author>
+        <summary type="text"><![CDATA[新的博客上线啦]]></summary>
+    </entry>
+        <entry>
+        <title>开往开往中</title>
+        <id>184816</id>
+        <link href="https://kegongteng.cn/blog/travellings-go?utm_source=blogfinder" />
+        <published>2026-11-29T19:45:00+08:00</published>
+        <author>
+            <name>Kegongteng</name>
+            <uri>https://kegongteng.cn</uri>
+        </author>
+        <summary type="text"><![CDATA[开往开往中]]></summary>
+    </entry>
+        <entry>
         <title>它，搞不好</title>
         <id>184792</id>
         <link href="https://hjyl.org/it-is-still-there/?utm_source=blogfinder" />
@@ -134,6 +178,17 @@
         <summary type="text"><![CDATA[辽东半岛最南端：黄渤海分界线]]></summary>
     </entry>
         <entry>
+        <title>记一次网络保安事件</title>
+        <id>184814</id>
+        <link href="https://baipin.pw/tech-study/security-accident.html?utm_source=blogfinder" />
+        <published>2026-11-29T16:35:50+08:00</published>
+        <author>
+            <name>百品博客</name>
+            <uri>https://baipin.pw</uri>
+        </author>
+        <summary type="text"><![CDATA[记一次网络保安事件]]></summary>
+    </entry>
+        <entry>
         <title>《和女儿们聊天》</title>
         <id>184783</id>
         <link href="https://www.weiwenchao.com/3046.html?utm_source=blogfinder" />
@@ -156,6 +211,17 @@
         <summary type="text"><![CDATA[村居之「 N 日隐」计划]]></summary>
     </entry>
         <entry>
+        <title>Rust 会越来越重要的</title>
+        <id>184819</id>
+        <link href="https://re.karlbaey.top/articles/rocky-road/rust-should-be-a-great-hit/?utm_source=blogfinder" />
+        <published>2026-11-29T16:04:57+08:00</published>
+        <author>
+            <name>Jerry Karlbaey</name>
+            <uri>https://re.karlbaey.top</uri>
+        </author>
+        <summary type="text"><![CDATA[Rust 会越来越重要的]]></summary>
+    </entry>
+        <entry>
         <title># 32 胡拉图说 | 调整一下博客样式，修改一下周刊格式</title>
         <id>184784</id>
         <link href="https://hulatu.com/posts/2026/11/29/newsletter-32/?utm_source=blogfinder" />
@@ -176,6 +242,17 @@
             <uri>https://www.seis-jun.xyz/</uri>
         </author>
         <summary type="text"><![CDATA[风骚律师s02e10]]></summary>
+    </entry>
+        <entry>
+        <title>Twikoo配置踩坑</title>
+        <id>184822</id>
+        <link href="https://blog.sky233.top/posts/a7b3124?utm_source=blogfinder" />
+        <published>2026-11-29T14:02:40+08:00</published>
+        <author>
+            <name>YaloisBlog</name>
+            <uri>https://blog.sky233.top</uri>
+        </author>
+        <summary type="text"><![CDATA[Twikoo配置踩坑]]></summary>
     </entry>
         <entry>
         <title>AI 写的网页为什么都长一个样？我给编辑器装了个 &quot;设计监工&quot;</title>
@@ -242,6 +319,17 @@
             <uri>https://blog.huaxiangshan.com</uri>
         </author>
         <summary type="text"><![CDATA[HiFi RUSH：感受节拍！]]></summary>
+    </entry>
+        <entry>
+        <title>移植｜Narrate 叙，将 Jane 的杂志风主题带到 Halo</title>
+        <id>184817</id>
+        <link href="https://www.puresky.top/archives/ywmEbFht?utm_source=blogfinder" />
+        <published>2026-11-29T10:45:10+08:00</published>
+        <author>
+            <name>轻雅阁</name>
+            <uri>https://www.puresky.top</uri>
+        </author>
+        <summary type="text"><![CDATA[移植｜Narrate 叙，将 Jane 的杂志风主题带到 Halo]]></summary>
     </entry>
         <entry>
         <title>永不当爹</title>
@@ -420,6 +508,39 @@
         <summary type="text"><![CDATA[✂️ LosslessCut：剪视频不重新编码，导出的片段和原片一样清晰]]></summary>
     </entry>
         <entry>
+        <title>极米投影仪开网络 ADB 实录：NEW Z6X 与 Z6X 第五代高亮版</title>
+        <id>184818</id>
+        <link href="https://szhshp.org/post/xgimi-z6x-projector-adb/?utm_source=blogfinder" />
+        <published>2026-11-29T08:00:00+08:00</published>
+        <author>
+            <name>szhshp 的第三边境研究所</name>
+            <uri>https://szhshp.org</uri>
+        </author>
+        <summary type="text"><![CDATA[极米投影仪开网络 ADB 实录：NEW Z6X 与 Z6X 第五代高亮版]]></summary>
+    </entry>
+        <entry>
+        <title>用了一阵 WorkBuddy，说点实在的</title>
+        <id>184815</id>
+        <link href="https://zyzhang.com/p/%E7%94%A8%E4%BA%86%E4%B8%80%E9%98%B5-WorkBuddy%E8%AF%B4%E7%82%B9%E5%AE%9E%E5%9C%A8%E7%9A%84/?utm_source=blogfinder" />
+        <published>2026-11-29T08:00:00+08:00</published>
+        <author>
+            <name>张智勇的博客</name>
+            <uri>https://www.zyzhang.com</uri>
+        </author>
+        <summary type="text"><![CDATA[用了一阵 WorkBuddy，说点实在的]]></summary>
+    </entry>
+        <entry>
+        <title>老妈在京 13 天</title>
+        <id>184808</id>
+        <link href="https://blog.gudong.site/2026/11/29/20261129-my-mom.html?utm_source=blogfinder" />
+        <published>2026-11-29T08:00:00+08:00</published>
+        <author>
+            <name>咕咚同学</name>
+            <uri>https://blog.gudong.site</uri>
+        </author>
+        <summary type="text"><![CDATA[老妈在京 13 天]]></summary>
+    </entry>
+        <entry>
         <title>大姐，这不是你家菜园子呀！</title>
         <id>184798</id>
         <link href="http://etom.top/archives/so297.html?utm_source=blogfinder" />
@@ -495,6 +616,17 @@
             <uri>https://hehuang.site</uri>
         </author>
         <summary type="text"><![CDATA[我的新博客主题]]></summary>
+    </entry>
+        <entry>
+        <title>关于近视的一些深思：家长管控真的是对的吗？</title>
+        <id>184823</id>
+        <link href="https://leenet.xyz/post/about-myopia?utm_source=blogfinder" />
+        <published>2026-11-29T00:00:00+08:00</published>
+        <author>
+            <name>里世界</name>
+            <uri>https://leenet.xyz</uri>
+        </author>
+        <summary type="text"><![CDATA[关于近视的一些深思：家长管控真的是对的吗？]]></summary>
     </entry>
         <entry>
         <title>嘿！你有WWW前缀吗？</title>
@@ -1804,27 +1936,5 @@
             <uri>https://www.chenrui.com</uri>
         </author>
         <summary type="text"><![CDATA[沉钝的温度]]></summary>
-    </entry>
-        <entry>
-        <title>欧卡 2 1.62 模组发布 – 琥珀色/橙色大灯改装件模组</title>
-        <id>184602</id>
-        <link href="https://wuminboke.site/uncategorized/ets2-amber-headlights-for-all-trucks-mod/?utm_source=blogfinder" />
-        <published>2026-11-27T06:43:39+08:00</published>
-        <author>
-            <name>无名博客</name>
-            <uri>https://wuminboke.site</uri>
-        </author>
-        <summary type="text"><![CDATA[欧卡 2 1.62 模组发布 – 琥珀色/橙色大灯改装件模组]]></summary>
-    </entry>
-        <entry>
-        <title>FlClash进阶配置教程</title>
-        <id>184647</id>
-        <link href="https://kexitu.com/blog/advanced-configuration-flclash?utm_source=blogfinder" />
-        <published>2026-11-27T03:14:00+08:00</published>
-        <author>
-            <name>柯希兔</name>
-            <uri>https://kexitu.com</uri>
-        </author>
-        <summary type="text"><![CDATA[FlClash进阶配置教程]]></summary>
     </entry>
     </feed>
