@@ -11,7 +11,18 @@
         <email>zzxworld@163.com</email>
         <uri>https://www.zzxworld.com</uri>
     </author>
-    <updated>2026-12-21T00:00:44+08:00</updated>
+    <updated>2026-12-21T04:03:47+08:00</updated>
+        <entry>
+        <title>Hugo 从 0.147 升到 0.170，这个博客先坏了两处</title>
+        <id>187547</id>
+        <link href="https://daoyuchan.com/blog/hugo-147-to-170/?utm_source=blogfinder" />
+        <published>2026-12-21T02:57:00+08:00</published>
+        <author>
+            <name>道与的不拆笔记</name>
+            <uri>https://daoyuchan.com</uri>
+        </author>
+        <summary type="text"><![CDATA[Hugo 从 0.147 升到 0.170，这个博客先坏了两处]]></summary>
+    </entry>
         <entry>
         <title>下雪了，围炉煮茶去</title>
         <id>187539</id>
@@ -33,6 +44,28 @@
             <uri>https://nicksxs.me</uri>
         </author>
         <summary type="text"><![CDATA[五款大模型 Pass@1 工程题同卷实测：Gemini Helium、Hydrogen、Muse 30B、DeepSeek V4 Pro 与 Qwen4]]></summary>
+    </entry>
+        <entry>
+        <title>我的 ThinkBook 又碎了一个件</title>
+        <id>187546</id>
+        <link href="https://www.yang1120.com/archives/798?utm_source=blogfinder" />
+        <published>2026-12-20T22:45:25+08:00</published>
+        <author>
+            <name>氧化某人</name>
+            <uri>https://www.yang1120.com</uri>
+        </author>
+        <summary type="text"><![CDATA[我的 ThinkBook 又碎了一个件]]></summary>
+    </entry>
+        <entry>
+        <title>词唱完了，吉他还在响</title>
+        <id>187548</id>
+        <link href="https://daoyuchan.com/posts/huanghun-weizou/?utm_source=blogfinder" />
+        <published>2026-12-20T22:22:00+08:00</published>
+        <author>
+            <name>道与的不拆笔记</name>
+            <uri>https://daoyuchan.com</uri>
+        </author>
+        <summary type="text"><![CDATA[词唱完了，吉他还在响]]></summary>
     </entry>
         <entry>
         <title>Magento 网站防漏洞入侵的自查脚本，2026版</title>
@@ -187,6 +220,17 @@
             <uri>https://hexo.limour.top</uri>
         </author>
         <summary type="text"><![CDATA[【观点】当 90% 的沟通交给 Agent，而旧秩序正在退潮：一个普通人的七年推演]]></summary>
+    </entry>
+        <entry>
+        <title>拒绝上瘾，自己主导生活方式</title>
+        <id>187545</id>
+        <link href="https://blog.veitzn.top/%e6%8b%92%e7%bb%9d%e4%b8%8a%e7%98%be%ef%bc%8c%e8%87%aa%e5%b7%b1%e4%b8%bb%e5%af%bc%e7%94%9f%e6%b4%bb%e6%96%b9%e5%bc%8f/?utm_source=blogfinder" />
+        <published>2026-12-20T15:23:30+08:00</published>
+        <author>
+            <name>Veitzn 的小屋</name>
+            <uri>https://blog.veitzn.top</uri>
+        </author>
+        <summary type="text"><![CDATA[拒绝上瘾，自己主导生活方式]]></summary>
     </entry>
         <entry>
         <title>炸丸子</title>
@@ -462,6 +506,17 @@
             <uri>https://upxuu.com</uri>
         </author>
         <summary type="text"><![CDATA[「说说」第一次用上下行对等4000M的带宽！]]></summary>
+    </entry>
+        <entry>
+        <title>开源 Pilothouse｜一张架构图管十几个项目，手机上用 AI 排障，一键生成 Codex 工单</title>
+        <id>187543</id>
+        <link href="https://icodeq.com/2026/9ee22d38feb6/?utm_source=blogfinder" />
+        <published>2026-12-20T06:11:48+08:00</published>
+        <author>
+            <name>Zkeq の Coding 日志</name>
+            <uri>https://icodeq.com</uri>
+        </author>
+        <summary type="text"><![CDATA[开源 Pilothouse｜一张架构图管十几个项目，手机上用 AI 排障，一键生成 Codex 工单]]></summary>
     </entry>
         <entry>
         <title>把整张卡片飞进文章页</title>
@@ -1969,60 +2024,5 @@
             <uri>https://www.seis-jun.xyz/</uri>
         </author>
         <summary type="text"><![CDATA[诗社]]></summary>
-    </entry>
-        <entry>
-        <title>看到一句话： 我希望自己对苦迟钝一点，迟钝到幸福到来的时候才回味过来甜有多甜。 我嘞个豆啊</title>
-        <id>187499</id>
-        <link href="https://ztgdblog.icu/notes#note-254?utm_source=blogfinder" />
-        <published>2026-12-18T03:58:50+08:00</published>
-        <author>
-            <name>ZTGD 的小窝</name>
-            <uri>https://ztgdblog.icu</uri>
-        </author>
-        <summary type="text"><![CDATA[看到一句话： 我希望自己对苦迟钝一点，迟钝到幸福到来的时候才回味过来甜有多甜。 我嘞个豆啊]]></summary>
-    </entry>
-        <entry>
-        <title>好孤单啊! 阿里云的99优惠最后一年了，28年换服务器了得。有没有能推荐的呀</title>
-        <id>187500</id>
-        <link href="https://ztgdblog.icu/notes#note-230?utm_source=blogfinder" />
-        <published>2026-12-18T03:42:28+08:00</published>
-        <author>
-            <name>ZTGD 的小窝</name>
-            <uri>https://ztgdblog.icu</uri>
-        </author>
-        <summary type="text"><![CDATA[好孤单啊! 阿里云的99优惠最后一年了，28年换服务器了得。有没有能推荐的呀]]></summary>
-    </entry>
-        <entry>
-        <title>Toots 448 2026 Nov.29 - Dec.5</title>
-        <id>187153</id>
-        <link href="https://z.arlmy.me/posts/MastodonArchives/2026/MastodonTootsArchives_20261205/?utm_source=blogfinder" />
-        <published>2026-12-18T00:34:27+08:00</published>
-        <author>
-            <name>素生</name>
-            <uri>https://z.arlmy.me</uri>
-        </author>
-        <summary type="text"><![CDATA[Toots 448 2026 Nov.29 - Dec.5]]></summary>
-    </entry>
-        <entry>
-        <title>最近惦念 20261120</title>
-        <id>187154</id>
-        <link href="https://z.arlmy.me/posts/TILs/thoughts/20261120_Recently/?utm_source=blogfinder" />
-        <published>2026-12-18T00:27:27+08:00</published>
-        <author>
-            <name>素生</name>
-            <uri>https://z.arlmy.me</uri>
-        </author>
-        <summary type="text"><![CDATA[最近惦念 20261120]]></summary>
-    </entry>
-        <entry>
-        <title>随思 #130 - 2026-12-17</title>
-        <id>187178</id>
-        <link href="http://qthinker.net/content/130?utm_source=blogfinder" />
-        <published>2026-12-18T00:11:02+08:00</published>
-        <author>
-            <name>Qthinker</name>
-            <uri>https://qthinker.net</uri>
-        </author>
-        <summary type="text"><![CDATA[随思 #130 - 2026-12-17]]></summary>
     </entry>
     </feed>
