@@ -11,7 +11,18 @@
         <email>zzxworld@163.com</email>
         <uri>https://www.zzxworld.com</uri>
     </author>
-    <updated>2026-12-21T23:01:37+08:00</updated>
+    <updated>2026-12-22T07:00:07+08:00</updated>
+        <entry>
+        <title>我用 Go 写了个下载器，5.7MB，能下 YouTube 4K 和 B 站</title>
+        <id>187636</id>
+        <link href="https://rawchen.com/212?utm_source=blogfinder" />
+        <published>2026-12-22T01:19:20+08:00</published>
+        <author>
+            <name>RawChen · Blog</name>
+            <uri>https://rawchen.com</uri>
+        </author>
+        <summary type="text"><![CDATA[我用 Go 写了个下载器，5.7MB，能下 YouTube 4K 和 B 站]]></summary>
+    </entry>
         <entry>
         <title>狗日的扫描器</title>
         <id>187627</id>
@@ -35,6 +46,17 @@
         <summary type="text"><![CDATA[如何用Claude Code速通思政作业]]></summary>
     </entry>
         <entry>
+        <title>人人都将成为agent应用开发工程师</title>
+        <id>187634</id>
+        <link href="https://www.inspirecl.asia/archives/1227.html?utm_source=blogfinder" />
+        <published>2026-12-21T22:31:32+08:00</published>
+        <author>
+            <name>沿途的风景</name>
+            <uri>https://www.inspirecl.asia</uri>
+        </author>
+        <summary type="text"><![CDATA[人人都将成为agent应用开发工程师]]></summary>
+    </entry>
+        <entry>
         <title>‌世界正念日</title>
         <id>187630</id>
         <link href="https://yunxiaowo.com/159.html?utm_source=blogfinder" />
@@ -44,6 +66,17 @@
             <uri>https://yunxiaowo.com/</uri>
         </author>
         <summary type="text"><![CDATA[‌世界正念日]]></summary>
+    </entry>
+        <entry>
+        <title>雪后初霁（202671221）</title>
+        <id>187631</id>
+        <link href="http://stuit.cn/Xiaolu/Post/1670.html?utm_source=blogfinder" />
+        <published>2026-12-21T21:59:30+08:00</published>
+        <author>
+            <name>风雨行者</name>
+            <uri>http://stuit.cn</uri>
+        </author>
+        <summary type="text"><![CDATA[雪后初霁（202671221）]]></summary>
     </entry>
         <entry>
         <title>闲机成阵：闲置电脑的分布式任务矩阵——一套可交付的个人算力调度方案（附全部源码）</title>
@@ -88,6 +121,28 @@
             <uri>https://upxuu.com</uri>
         </author>
         <summary type="text"><![CDATA[「说说」博客100k访问量留念~]]></summary>
+    </entry>
+        <entry>
+        <title>连夜骑摩托车去看雪，一场意外的冰雪之旅</title>
+        <id>187633</id>
+        <link href="https://www.htaoo.com/record/949.html?utm_source=blogfinder" />
+        <published>2026-12-21T19:00:00+08:00</published>
+        <author>
+            <name>核桃小屋</name>
+            <uri>https://www.htaoo.com</uri>
+        </author>
+        <summary type="text"><![CDATA[连夜骑摩托车去看雪，一场意外的冰雪之旅]]></summary>
+    </entry>
+        <entry>
+        <title>耶诞、圣诞，和洋节</title>
+        <id>187632</id>
+        <link href="https://mobius.blog/27329.html?utm_source=blogfinder" />
+        <published>2026-12-21T17:16:35+08:00</published>
+        <author>
+            <name>莫比乌斯</name>
+            <uri>https://mobius.blog</uri>
+        </author>
+        <summary type="text"><![CDATA[耶诞、圣诞，和洋节]]></summary>
     </entry>
         <entry>
         <title>2026-12-21-学习问答</title>
@@ -220,6 +275,17 @@
             <uri>https://chenbozheng.com</uri>
         </author>
         <summary type="text"><![CDATA[你有多久没读书了？注意力经济时代最稀缺的就是你的注意力]]></summary>
+    </entry>
+        <entry>
+        <title>AI时代的大脑过载</title>
+        <id>187637</id>
+        <link href="https://www.gmcllp.cn/990.html?utm_source=blogfinder" />
+        <published>2026-12-21T14:27:00+08:00</published>
+        <author>
+            <name>关关和六六的 Blog</name>
+            <uri>https://www.gmcllp.cn</uri>
+        </author>
+        <summary type="text"><![CDATA[AI时代的大脑过载]]></summary>
     </entry>
         <entry>
         <title>助记词截图存相册、存云盘，为什么等于把钥匙挂在门外？已经截图了怎么办</title>
@@ -420,6 +486,17 @@
         <summary type="text"><![CDATA[大脑充血 Vol.106：不再自托管 RSS、Anna&#039;s Archive 被强制执法]]></summary>
     </entry>
         <entry>
+        <title>维权</title>
+        <id>187638</id>
+        <link href="https://fuxes.cn/diaries/维权?utm_source=blogfinder" />
+        <published>2026-12-21T08:00:00+08:00</published>
+        <author>
+            <name>浮生闲话</name>
+            <uri>https://fuxes.cn</uri>
+        </author>
+        <summary type="text"><![CDATA[维权]]></summary>
+    </entry>
+        <entry>
         <title>道歉</title>
         <id>187553</id>
         <link href="https://www.seis-jun.xyz/blog/2026-12-21-apology.html?utm_source=blogfinder" />
@@ -539,6 +616,17 @@
             <uri>http://stuit.cn</uri>
         </author>
         <summary type="text"><![CDATA[饭前水果·桔和橙（20261218）]]></summary>
+    </entry>
+        <entry>
+        <title>人生就是一场体验</title>
+        <id>187635</id>
+        <link href="https://tumutanzi.com/archives/17671/?utm_source=blogfinder" />
+        <published>2026-12-21T00:00:00+08:00</published>
+        <author>
+            <name>土木坛子</name>
+            <uri>https://tumutanzi.com</uri>
+        </author>
+        <summary type="text"><![CDATA[人生就是一场体验]]></summary>
     </entry>
         <entry>
         <title>下雪了，围炉煮茶去</title>
@@ -792,6 +880,17 @@
             <uri>https://www.weiwenchao.com</uri>
         </author>
         <summary type="text"><![CDATA[《我的若干碎语，及解读》（1）]]></summary>
+    </entry>
+        <entry>
+        <title>秦二世必须死 · 读后感</title>
+        <id>187640</id>
+        <link href="https://blog.step-forward.cn/p/qiner-review/?utm_source=blogfinder" />
+        <published>2026-12-20T16:10:00+08:00</published>
+        <author>
+            <name>Nick&#039;s Blog</name>
+            <uri>https://blog.step-forward.cn</uri>
+        </author>
+        <summary type="text"><![CDATA[秦二世必须死 · 读后感]]></summary>
     </entry>
         <entry>
         <title>【观点】当 90% 的沟通交给 Agent，而旧秩序正在退潮：一个普通人的七年推演</title>
@@ -1815,49 +1914,5 @@
             <uri>https://30b.top</uri>
         </author>
         <summary type="text"><![CDATA[从厄尔尼诺讲粮食危机]]></summary>
-    </entry>
-        <entry>
-        <title>聂赫留朵夫式行善</title>
-        <id>187391</id>
-        <link href="https://hehuang.site/p/nekhlyudov-style-benevolence/?utm_source=blogfinder" />
-        <published>2026-12-19T00:05:00+08:00</published>
-        <author>
-            <name>合荒小站</name>
-            <uri>https://hehuang.site</uri>
-        </author>
-        <summary type="text"><![CDATA[聂赫留朵夫式行善]]></summary>
-    </entry>
-        <entry>
-        <title>我的2026年哔哩哔哩年度报告</title>
-        <id>187344</id>
-        <link href="https://lcrworld.xyz/articles/90?utm_source=blogfinder" />
-        <published>2026-12-18T23:53:21+08:00</published>
-        <author>
-            <name>lcrworld&#039;s Blog</name>
-            <uri>https://lcrworld.xyz</uri>
-        </author>
-        <summary type="text"><![CDATA[我的2026年哔哩哔哩年度报告]]></summary>
-    </entry>
-        <entry>
-        <title>我不喜欢</title>
-        <id>187337</id>
-        <link href="https://hux.ink/posts/what-i-dislike/?utm_source=blogfinder" />
-        <published>2026-12-18T23:16:45+08:00</published>
-        <author>
-            <name>Counting Stars</name>
-            <uri>https://hux.ink</uri>
-        </author>
-        <summary type="text"><![CDATA[我不喜欢]]></summary>
-    </entry>
-        <entry>
-        <title>活在现实之外的一个我</title>
-        <id>187339</id>
-        <link href="https://www.geedea.pro/article/detached-from-reality/?utm_source=blogfinder" />
-        <published>2026-12-18T23:14:06+08:00</published>
-        <author>
-            <name>極客死亡計劃</name>
-            <uri>https://www.geedea.pro</uri>
-        </author>
-        <summary type="text"><![CDATA[活在现实之外的一个我]]></summary>
     </entry>
     </feed>
