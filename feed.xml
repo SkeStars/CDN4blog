@@ -11,7 +11,73 @@
         <email>zzxworld@163.com</email>
         <uri>https://www.zzxworld.com</uri>
     </author>
-    <updated>2026-12-26T21:00:48+08:00</updated>
+    <updated>2026-12-27T00:00:45+08:00</updated>
+        <entry>
+        <title>线性代数考完了</title>
+        <id>188558</id>
+        <link href="https://yuehuiserendipity.com/2026/12/26/finish-linear-algebra-exam/?utm_source=blogfinder" />
+        <published>2026-12-26T22:23:28+08:00</published>
+        <author>
+            <name>月晖</name>
+            <uri>https://yuehuiserendipity.com</uri>
+        </author>
+        <summary type="text"><![CDATA[线性代数考完了]]></summary>
+    </entry>
+        <entry>
+        <title>醇香小记·第二十四期</title>
+        <id>188555</id>
+        <link href="https://blog.kfdzcoffee.cn/zh/archives/mellownote24/?utm_source=blogfinder" />
+        <published>2026-12-26T21:42:05+08:00</published>
+        <author>
+            <name>咖啡豆子 coffee 的小站</name>
+            <uri>https://blog.kfdzcoffee.cn</uri>
+        </author>
+        <summary type="text"><![CDATA[醇香小记·第二十四期]]></summary>
+    </entry>
+        <entry>
+        <title>博客教没有现成坐标，我按原文收了一张四象限图</title>
+        <id>188557</id>
+        <link href="https://daoyuchan.com/blog/blogism-quadrant/?utm_source=blogfinder" />
+        <published>2026-12-26T21:26:00+08:00</published>
+        <author>
+            <name>道与的不拆笔记</name>
+            <uri>https://daoyuchan.com</uri>
+        </author>
+        <summary type="text"><![CDATA[博客教没有现成坐标，我按原文收了一张四象限图]]></summary>
+    </entry>
+        <entry>
+        <title>熊猫小A: 终于等到了 HBO 剧版《哈利·波特》，当然要在圣诞夜仔细鉴赏～ 目前两集来看非...</title>
+        <id>188542</id>
+        <link href="https://blog.imalan.cn/archives/memo-20261226-2122/?utm_source=blogfinder" />
+        <published>2026-12-26T21:17:29+08:00</published>
+        <author>
+            <name>失眠海峡</name>
+            <uri>https://blog.imalan.cn</uri>
+        </author>
+        <summary type="text"><![CDATA[熊猫小A: 终于等到了 HBO 剧版《哈利·波特》，当然要在圣诞夜仔细鉴赏～ 目前两集来看非...]]></summary>
+    </entry>
+        <entry>
+        <title>我的2026，动</title>
+        <id>188551</id>
+        <link href="https://www.chenrui.com/post/3539.html?utm_source=blogfinder" />
+        <published>2026-12-26T21:02:02+08:00</published>
+        <author>
+            <name>不可</name>
+            <uri>https://www.chenrui.com</uri>
+        </author>
+        <summary type="text"><![CDATA[我的2026，动]]></summary>
+    </entry>
+        <entry>
+        <title>推荐一个好用的压缩图片软件 —  PicPress 轻压</title>
+        <id>188556</id>
+        <link href="https://jyblog.com/6264?utm_source=blogfinder" />
+        <published>2026-12-26T20:58:58+08:00</published>
+        <author>
+            <name>倦意博客</name>
+            <uri>https://jyblog.com</uri>
+        </author>
+        <summary type="text"><![CDATA[推荐一个好用的压缩图片软件 —  PicPress 轻压]]></summary>
+    </entry>
         <entry>
         <title>从个站商店关站，看独立博客聚合站的黄昏</title>
         <id>188538</id>
@@ -22,6 +88,61 @@
             <uri>https://www.3v.hk</uri>
         </author>
         <summary type="text"><![CDATA[从个站商店关站，看独立博客聚合站的黄昏]]></summary>
+    </entry>
+        <entry>
+        <title>一次 Docker 守护进程 CPU 飙升至 100%+ 的排查实录</title>
+        <id>188541</id>
+        <link href="https://www.sunzhongwei.com/docker-cpu-high?utm_source=blogfinder" />
+        <published>2026-12-26T20:11:18+08:00</published>
+        <author>
+            <name>大象笔记</name>
+            <uri>https://www.sunzhongwei.com</uri>
+        </author>
+        <summary type="text"><![CDATA[一次 Docker 守护进程 CPU 飙升至 100%+ 的排查实录]]></summary>
+    </entry>
+        <entry>
+        <title>一种纯过日子的饭</title>
+        <id>188547</id>
+        <link href="https://liangmouyin.com/blog/a-simple-everyday-meal/?utm_source=blogfinder" />
+        <published>2026-12-26T20:00:42+08:00</published>
+        <author>
+            <name>梁某银</name>
+            <uri>https://liangmouyin.com</uri>
+        </author>
+        <summary type="text"><![CDATA[一种纯过日子的饭]]></summary>
+    </entry>
+        <entry>
+        <title>2026 年度博客研究报告（Gemini 版）</title>
+        <id>188546</id>
+        <link href="https://liangmouyin.com/blog/2026-blog-review-gemini/?utm_source=blogfinder" />
+        <published>2026-12-26T20:00:42+08:00</published>
+        <author>
+            <name>梁某银</name>
+            <uri>https://liangmouyin.com</uri>
+        </author>
+        <summary type="text"><![CDATA[2026 年度博客研究报告（Gemini 版）]]></summary>
+    </entry>
+        <entry>
+        <title>博客域名一周年啦！</title>
+        <id>188560</id>
+        <link href="https://zooyoo.top/article/77/?utm_source=blogfinder" />
+        <published>2026-12-26T19:55:00+08:00</published>
+        <author>
+            <name>热衷于的博客</name>
+            <uri>https://zooyoo.top</uri>
+        </author>
+        <summary type="text"><![CDATA[博客域名一周年啦！]]></summary>
+    </entry>
+        <entry>
+        <title>收到一封数据库泄露的提醒邮件</title>
+        <id>188552</id>
+        <link href="https://fxpai.com/article/shoudaoyifengshujukuxieloudetixingyoujian?utm_source=blogfinder" />
+        <published>2026-12-26T19:50:52+08:00</published>
+        <author>
+            <name>非学·派</name>
+            <uri>https://fxpai.com</uri>
+        </author>
+        <summary type="text"><![CDATA[收到一封数据库泄露的提醒邮件]]></summary>
     </entry>
         <entry>
         <title>AI降本增效之两小时一个装修客户跟进系统</title>
@@ -35,6 +156,39 @@
         <summary type="text"><![CDATA[AI降本增效之两小时一个装修客户跟进系统]]></summary>
     </entry>
         <entry>
+        <title>我的2026 | 有人走了，有人还在</title>
+        <id>188544</id>
+        <link href="https://zhujay.com/blog/blog_detail.html?id=1313&amp;utm_source=blogfinder" />
+        <published>2026-12-26T19:48:26+08:00</published>
+        <author>
+            <name>朱小呆</name>
+            <uri>https://zhujay.com</uri>
+        </author>
+        <summary type="text"><![CDATA[我的2026 | 有人走了，有人还在]]></summary>
+    </entry>
+        <entry>
+        <title>夜间乡道，智驾自己开的</title>
+        <id>188553</id>
+        <link href="https://fxpai.com/article/yejianxiangdaozhijiazijikaide?utm_source=blogfinder" />
+        <published>2026-12-26T19:44:59+08:00</published>
+        <author>
+            <name>非学·派</name>
+            <uri>https://fxpai.com</uri>
+        </author>
+        <summary type="text"><![CDATA[夜间乡道，智驾自己开的]]></summary>
+    </entry>
+        <entry>
+        <title>永久免费的gpt 6.3 astra ，但是隐私换token?</title>
+        <id>188545</id>
+        <link href="https://upxuu.com/posts/free-gpt6-3-a/?utm_source=blogfinder" />
+        <published>2026-12-26T19:10:00+08:00</published>
+        <author>
+            <name>UpXuu&#039;s blog</name>
+            <uri>https://upxuu.com</uri>
+        </author>
+        <summary type="text"><![CDATA[永久免费的gpt 6.3 astra ，但是隐私换token?]]></summary>
+    </entry>
+        <entry>
         <title>一个周记 6</title>
         <id>188527</id>
         <link href="https://sliun.com/week6/?utm_source=blogfinder" />
@@ -44,6 +198,17 @@
             <uri>https://sliun.com</uri>
         </author>
         <summary type="text"><![CDATA[一个周记 6]]></summary>
+    </entry>
+        <entry>
+        <title>给小米音箱弄了个点歌台</title>
+        <id>188554</id>
+        <link href="https://fxpai.com/article/xiaomiyinxiangdiangetai?utm_source=blogfinder" />
+        <published>2026-12-26T17:35:40+08:00</published>
+        <author>
+            <name>非学·派</name>
+            <uri>https://fxpai.com</uri>
+        </author>
+        <summary type="text"><![CDATA[给小米音箱弄了个点歌台]]></summary>
     </entry>
         <entry>
         <title>Pboot程序RSS订阅部署方法</title>
@@ -101,6 +266,17 @@
         <summary type="text"><![CDATA[对老总无知或者恶意的评价]]></summary>
     </entry>
         <entry>
+        <title>关于xv6里exec与pipe的相关解释</title>
+        <id>188549</id>
+        <link href="https://blog.cavill.site/posts/xv6-exec-and-pipe/?utm_source=blogfinder" />
+        <published>2026-12-26T15:00:31+08:00</published>
+        <author>
+            <name>Cavill&#039;s Blog</name>
+            <uri>https://blog.cavill.site</uri>
+        </author>
+        <summary type="text"><![CDATA[关于xv6里exec与pipe的相关解释]]></summary>
+    </entry>
+        <entry>
         <title>《云冈闫帝》第七章 神使</title>
         <id>188539</id>
         <link href="https://daoyingzi.com/xiuxing-daoyou-g/?utm_source=blogfinder" />
@@ -132,6 +308,28 @@
             <uri>https://fxpai.com</uri>
         </author>
         <summary type="text"><![CDATA[上周圣诞、这周元旦、下周完蛋]]></summary>
+    </entry>
+        <entry>
+        <title>新装了米家智能锁，聊聊感受</title>
+        <id>188550</id>
+        <link href="https://sheep5.net/archives/26122613?utm_source=blogfinder" />
+        <published>2026-12-26T13:49:00+08:00</published>
+        <author>
+            <name>Sheep5</name>
+            <uri>https://sheep5.net</uri>
+        </author>
+        <summary type="text"><![CDATA[新装了米家智能锁，聊聊感受]]></summary>
+    </entry>
+        <entry>
+        <title>Typecho主题「Sujian」：一页素笺，慢火煮寻常</title>
+        <id>188559</id>
+        <link href="https://bluehe.cn/archives/sujian-overview?utm_source=blogfinder" />
+        <published>2026-12-26T13:48:00+08:00</published>
+        <author>
+            <name>云心怀鹤</name>
+            <uri>https://bluehe.cn</uri>
+        </author>
+        <summary type="text"><![CDATA[Typecho主题「Sujian」：一页素笺，慢火煮寻常]]></summary>
     </entry>
         <entry>
         <title>博客QQ音乐VIP cookie自动续期方案</title>
@@ -253,6 +451,17 @@
             <uri>https://www.wangdu.site</uri>
         </author>
         <summary type="text"><![CDATA[Ryujinx 龙神模拟器下载与安装教程（Ryubing 版，含中文设置）]]></summary>
+    </entry>
+        <entry>
+        <title>纪伊半岛南部行 02</title>
+        <id>188543</id>
+        <link href="https://blog.pursuitus.com/journey-to-the-southern-part-of-the-kii-peninsula-part-2.html?utm_source=blogfinder" />
+        <published>2026-12-26T10:15:42+08:00</published>
+        <author>
+            <name>Ouroboros</name>
+            <uri>https://blog.pursuitus.com</uri>
+        </author>
+        <summary type="text"><![CDATA[纪伊半岛南部行 02]]></summary>
     </entry>
         <entry>
         <title>🆕 PPT Master v8.2.0 更新，旧 PPT 转回可编辑页面更完整，图表表格查得更严！</title>
@@ -561,6 +770,17 @@
             <uri>https://blog.liuhangyv.top</uri>
         </author>
         <summary type="text"><![CDATA[当编辑器不再「看终端猜意思」：Agent Client Protocol（ACP）入门]]></summary>
+    </entry>
+        <entry>
+        <title>地球是围着钟楼转的</title>
+        <id>188548</id>
+        <link href="https://liangmouyin.com/blog/xiren-3-three-sketches/?utm_source=blogfinder" />
+        <published>2026-12-25T21:00:00+08:00</published>
+        <author>
+            <name>梁某银</name>
+            <uri>https://liangmouyin.com</uri>
+        </author>
+        <summary type="text"><![CDATA[地球是围着钟楼转的]]></summary>
     </entry>
         <entry>
         <title>重返·狼群</title>
@@ -2145,203 +2365,5 @@
             <uri>https://www.biibii.cn</uri>
         </author>
         <summary type="text"><![CDATA[InspurFRUTool：好用的浪潮服务器FRU刷写工具]]></summary>
-    </entry>
-        <entry>
-        <title>烤上全羊过冬至</title>
-        <id>188195</id>
-        <link href="https://tumutanzi.com/archives/17673/?utm_source=blogfinder" />
-        <published>2026-12-24T00:00:00+08:00</published>
-        <author>
-            <name>土木坛子</name>
-            <uri>https://tumutanzi.com</uri>
-        </author>
-        <summary type="text"><![CDATA[烤上全羊过冬至]]></summary>
-    </entry>
-        <entry>
-        <title>我的开源项目</title>
-        <id>188155</id>
-        <link href="https://daoyuchan.com/projects/?utm_source=blogfinder" />
-        <published>2026-12-23T23:20:00+08:00</published>
-        <author>
-            <name>道与的不拆笔记</name>
-            <uri>https://daoyuchan.com</uri>
-        </author>
-        <summary type="text"><![CDATA[我的开源项目]]></summary>
-    </entry>
-        <entry>
-        <title>谈谈最近很火的手机遥测组件的事</title>
-        <id>188138</id>
-        <link href="https://fxpai.com/article/tantanzuijinhenhuodeshoujiyaocezujiandeshi?utm_source=blogfinder" />
-        <published>2026-12-23T23:05:21+08:00</published>
-        <author>
-            <name>非学·派</name>
-            <uri>https://fxpai.com</uri>
-        </author>
-        <summary type="text"><![CDATA[谈谈最近很火的手机遥测组件的事]]></summary>
-    </entry>
-        <entry>
-        <title>最近使用辅助驾驶的情况</title>
-        <id>188139</id>
-        <link href="https://fxpai.com/article/zuijinshiyongfuzhujiashideqingkuang?utm_source=blogfinder" />
-        <published>2026-12-23T22:55:33+08:00</published>
-        <author>
-            <name>非学·派</name>
-            <uri>https://fxpai.com</uri>
-        </author>
-        <summary type="text"><![CDATA[最近使用辅助驾驶的情况]]></summary>
-    </entry>
-        <entry>
-        <title>为什么用了 AI，事情反而更乱了？</title>
-        <id>188189</id>
-        <link href="https://www.tortorse.com/archives/why-ai-makes-things-messier/?utm_source=blogfinder" />
-        <published>2026-12-23T22:55:00+08:00</published>
-        <author>
-            <name>愆伏</name>
-            <uri>https://www.tortorse.com</uri>
-        </author>
-        <summary type="text"><![CDATA[为什么用了 AI，事情反而更乱了？]]></summary>
-    </entry>
-        <entry>
-        <title>编译了一套写作App</title>
-        <id>188128</id>
-        <link href="https://usj.cc/20261223225220.html?utm_source=blogfinder" />
-        <published>2026-12-23T22:54:32+08:00</published>
-        <author>
-            <name>优世界</name>
-            <uri>https://usj.cc</uri>
-        </author>
-        <summary type="text"><![CDATA[编译了一套写作App]]></summary>
-    </entry>
-        <entry>
-        <title>一次简单的 AI 工作模式实践——自动化实现小米音响播放本地或其他音源音乐</title>
-        <id>188140</id>
-        <link href="https://fxpai.com/article/yicijiandande-ai-gongzuomoshishijianzidonghuashixianxiaomiyinxiangbofangbendehuoqitayinyuanyinle?utm_source=blogfinder" />
-        <published>2026-12-23T22:41:41+08:00</published>
-        <author>
-            <name>非学·派</name>
-            <uri>https://fxpai.com</uri>
-        </author>
-        <summary type="text"><![CDATA[一次简单的 AI 工作模式实践——自动化实现小米音响播放本地或其他音源音乐]]></summary>
-    </entry>
-        <entry>
-        <title>好心情全糟践了，唉</title>
-        <id>188119</id>
-        <link href="https://ztgdblog.icu/notes#note-675?utm_source=blogfinder" />
-        <published>2026-12-23T22:33:56+08:00</published>
-        <author>
-            <name>ZTGD 的小窝</name>
-            <uri>https://ztgdblog.icu</uri>
-        </author>
-        <summary type="text"><![CDATA[好心情全糟践了，唉]]></summary>
-    </entry>
-        <entry>
-        <title>点吉野家外卖，不给我筷子</title>
-        <id>187899</id>
-        <link href="https://yuehuiserendipity.com/2026/12/23/order-yoshinoya-delivery-without-chopsticks/?utm_source=blogfinder" />
-        <published>2026-12-23T22:31:13+08:00</published>
-        <author>
-            <name>月晖</name>
-            <uri>https://yuehuiserendipity.com</uri>
-        </author>
-        <summary type="text"><![CDATA[点吉野家外卖，不给我筷子]]></summary>
-    </entry>
-        <entry>
-        <title>中年人心酸理发卡</title>
-        <id>188141</id>
-        <link href="https://fxpai.com/article/zhongnianrenxinsuanlifaka?utm_source=blogfinder" />
-        <published>2026-12-23T22:27:33+08:00</published>
-        <author>
-            <name>非学·派</name>
-            <uri>https://fxpai.com</uri>
-        </author>
-        <summary type="text"><![CDATA[中年人心酸理发卡]]></summary>
-    </entry>
-        <entry>
-        <title>小报童搞钱专栏怎么选，先分清你要项目、路径还是框架</title>
-        <id>187896</id>
-        <link href="https://daoyuchan.com/blog/xiaobot-money-columns/?utm_source=blogfinder" />
-        <published>2026-12-23T22:25:00+08:00</published>
-        <author>
-            <name>道与的不拆笔记</name>
-            <uri>https://daoyuchan.com</uri>
-        </author>
-        <summary type="text"><![CDATA[小报童搞钱专栏怎么选，先分清你要项目、路径还是框架]]></summary>
-    </entry>
-        <entry>
-        <title>小报童 AI 专栏怎么选，三本先按你卡在哪一层来分</title>
-        <id>187897</id>
-        <link href="https://daoyuchan.com/blog/xiaobot-ai-columns/?utm_source=blogfinder" />
-        <published>2026-12-23T22:20:00+08:00</published>
-        <author>
-            <name>道与的不拆笔记</name>
-            <uri>https://daoyuchan.com</uri>
-        </author>
-        <summary type="text"><![CDATA[小报童 AI 专栏怎么选，三本先按你卡在哪一层来分]]></summary>
-    </entry>
-        <entry>
-        <title>AI 客服转人工为什么这么难？找不到人工客服，我们普通人该怎么办</title>
-        <id>188146</id>
-        <link href="https://chenbozheng.com/ai/2568.html?utm_source=blogfinder" />
-        <published>2026-12-23T22:06:31+08:00</published>
-        <author>
-            <name>伯正博客</name>
-            <uri>https://chenbozheng.com</uri>
-        </author>
-        <summary type="text"><![CDATA[AI 客服转人工为什么这么难？找不到人工客服，我们普通人该怎么办]]></summary>
-    </entry>
-        <entry>
-        <title>我有两个女儿</title>
-        <id>188136</id>
-        <link href="https://dujun.io/i-have-two-daughters.html?utm_source=blogfinder" />
-        <published>2026-12-23T21:53:52+08:00</published>
-        <author>
-            <name>杜郎俊赏</name>
-            <uri>https://dujun.io</uri>
-        </author>
-        <summary type="text"><![CDATA[我有两个女儿]]></summary>
-    </entry>
-        <entry>
-        <title>救场的代价</title>
-        <id>187901</id>
-        <link href="https://blog.solazy.me/20261223/?utm_source=blogfinder" />
-        <published>2026-12-23T21:30:00+08:00</published>
-        <author>
-            <name>So!azy</name>
-            <uri>https://blog.solazy.me</uri>
-        </author>
-        <summary type="text"><![CDATA[救场的代价]]></summary>
-    </entry>
-        <entry>
-        <title>常见乒乓底板结构</title>
-        <id>187902</id>
-        <link href="https://oheng.com/common-table-tennis-floor-structures/?utm_source=blogfinder" />
-        <published>2026-12-23T21:22:00+08:00</published>
-        <author>
-            <name>飞觞醉月</name>
-            <uri>https://oheng.com</uri>
-        </author>
-        <summary type="text"><![CDATA[常见乒乓底板结构]]></summary>
-    </entry>
-        <entry>
-        <title>冬至节日</title>
-        <id>188120</id>
-        <link href="https://ficor.net/archives/72?utm_source=blogfinder" />
-        <published>2026-12-23T21:15:00+08:00</published>
-        <author>
-            <name>荒野菲克</name>
-            <uri>https://ficor.net</uri>
-        </author>
-        <summary type="text"><![CDATA[冬至节日]]></summary>
-    </entry>
-        <entry>
-        <title>你的博客评论区，正在劝退想留言的人</title>
-        <id>187890</id>
-        <link href="https://jyblog.com/6262?utm_source=blogfinder" />
-        <published>2026-12-23T21:08:00+08:00</published>
-        <author>
-            <name>倦意博客</name>
-            <uri>https://jyblog.com</uri>
-        </author>
-        <summary type="text"><![CDATA[你的博客评论区，正在劝退想留言的人]]></summary>
     </entry>
     </feed>
