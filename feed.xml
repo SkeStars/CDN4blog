@@ -11,7 +11,29 @@
         <email>zzxworld@163.com</email>
         <uri>https://www.zzxworld.com</uri>
     </author>
-    <updated>2026-12-30T00:00:47+08:00</updated>
+    <updated>2026-12-30T04:03:48+08:00</updated>
+        <entry>
+        <title>十年之约 2026 年终总结：AI 写得这么快，人写的放哪儿</title>
+        <id>188949</id>
+        <link href="https://lastone.art/foreverblog-2026-review/?utm_source=blogfinder" />
+        <published>2026-12-30T00:52:54+08:00</published>
+        <author>
+            <name>一稿计划</name>
+            <uri>https://lastone.art</uri>
+        </author>
+        <summary type="text"><![CDATA[十年之约 2026 年终总结：AI 写得这么快，人写的放哪儿]]></summary>
+    </entry>
+        <entry>
+        <title>2026年度总结</title>
+        <id>188964</id>
+        <link href="https://whitebear.im/archives/36/?utm_source=blogfinder" />
+        <published>2026-12-30T00:09:23+08:00</published>
+        <author>
+            <name>I&#039;m WhiteBear</name>
+            <uri>https://whitebear.im</uri>
+        </author>
+        <summary type="text"><![CDATA[2026年度总结]]></summary>
+    </entry>
         <entry>
         <title>2026自由行：北京篇（上）</title>
         <id>188943</id>
@@ -222,6 +244,17 @@
         <summary type="text"><![CDATA[RTX 5060 Ti 16G 本地部署 Qwen4-35B-A3B：256K 上下文、246 TPS 调优实录]]></summary>
     </entry>
         <entry>
+        <title>深夜背诵有感</title>
+        <id>188965</id>
+        <link href="https://wp.qwq2022.top/2026/12/29/%e6%b7%b1%e5%a4%9c%e8%83%8c%e8%af%b5%e6%9c%89%e6%84%9f/?utm_source=blogfinder" />
+        <published>2026-12-29T16:03:51+08:00</published>
+        <author>
+            <name>清枫の小窝</name>
+            <uri>https://wp.qwq2022.top</uri>
+        </author>
+        <summary type="text"><![CDATA[深夜背诵有感]]></summary>
+    </entry>
+        <entry>
         <title>投资自己这件事，我好像做反了</title>
         <id>188918</id>
         <link href="https://www.tortorse.com/archives/investing-in-myself-backwards/?utm_source=blogfinder" />
@@ -299,6 +332,28 @@
         <summary type="text"><![CDATA[《幽梦影》全文原文+深度解读：会享受生活，也是一种本事]]></summary>
     </entry>
         <entry>
+        <title>在 AI 阴影下的在线面试</title>
+        <id>188966</id>
+        <link href="https://www.xiabingbao.com/post/interview-in-ai-tqslzg.html?utm_source=blogfinder" />
+        <published>2026-12-29T13:59:40+08:00</published>
+        <author>
+            <name>蚊子的前端博客</name>
+            <uri>https://www.xiabingbao.com</uri>
+        </author>
+        <summary type="text"><![CDATA[在 AI 阴影下的在线面试]]></summary>
+    </entry>
+        <entry>
+        <title>喜提马宝宝一枚</title>
+        <id>188950</id>
+        <link href="https://zhoutian.com/402.html?utm_source=blogfinder" />
+        <published>2026-12-29T13:58:00+08:00</published>
+        <author>
+            <name>周天记</name>
+            <uri>https://zhoutian.com</uri>
+        </author>
+        <summary type="text"><![CDATA[喜提马宝宝一枚]]></summary>
+    </entry>
+        <entry>
         <title>明星越来越不明</title>
         <id>188907</id>
         <link href="https://jiangcl.com/5236?utm_source=blogfinder" />
@@ -374,6 +429,17 @@
             <uri>https://www.tinsur.cn</uri>
         </author>
         <summary type="text"><![CDATA[北京人大金仓安装过程图文详解]]></summary>
+    </entry>
+        <entry>
+        <title>拯救自托管 Forgejo——抵御语言模型爬虫</title>
+        <id>188962</id>
+        <link href="https://blog.hpcesia.com/posts/save-my-forgejo-from-crawlers/?utm_source=blogfinder" />
+        <published>2026-12-29T10:35:00+08:00</published>
+        <author>
+            <name>Klapring</name>
+            <uri>https://blog.hpcesia.com</uri>
+        </author>
+        <summary type="text"><![CDATA[拯救自托管 Forgejo——抵御语言模型爬虫]]></summary>
     </entry>
         <entry>
         <title>🆕 TypeFree v4.1.1 更新，中文词库扩到15.3万，打长句选词更准！</title>
@@ -462,6 +528,17 @@
             <uri>https://www.huluohu.com</uri>
         </author>
         <summary type="text"><![CDATA[🆕 SnowAir 轻雪 v0.1.36-lite 更新，长截图能截选框外的内容，贴图可以彻底销毁！]]></summary>
+    </entry>
+        <entry>
+        <title>2026 年终总结</title>
+        <id>188951</id>
+        <link href="https://ssshooter.com/2026-summary/?utm_source=blogfinder" />
+        <published>2026-12-29T09:37:41+08:00</published>
+        <author>
+            <name>Usubeni Fantasy</name>
+            <uri>https://ssshooter.com</uri>
+        </author>
+        <summary type="text"><![CDATA[2026 年终总结]]></summary>
     </entry>
         <entry>
         <title>骂人“人品不行”真的有用吗？</title>
@@ -572,6 +649,17 @@
             <uri>https://blog.dao.js.cn</uri>
         </author>
         <summary type="text"><![CDATA[把WordPress搬进WorkBuddy：Wordpress 站点连接器]]></summary>
+    </entry>
+        <entry>
+        <title>三晋访古：忻州、应县</title>
+        <id>188963</id>
+        <link href="https://kangaroogao.com/posts/3d32/?utm_source=blogfinder" />
+        <published>2026-12-28T23:27:11+08:00</published>
+        <author>
+            <name>三峡星河</name>
+            <uri>https://kangaroogao.com</uri>
+        </author>
+        <summary type="text"><![CDATA[三晋访古：忻州、应县]]></summary>
     </entry>
         <entry>
         <title>写在 2026 年的最后几天</title>
@@ -1045,6 +1133,17 @@
             <uri>https://dansalways.top</uri>
         </author>
         <summary type="text"><![CDATA[时间真是个神奇的玩意儿。早上看到朋友圈里小学喜欢的女生的动态，发了张一家三口的照片。...]]></summary>
+    </entry>
+        <entry>
+        <title>如果让我来重新设计身份证</title>
+        <id>188967</id>
+        <link href="https://www.xiabingbao.com/post/redesign-idcard-tqqjdw.html?utm_source=blogfinder" />
+        <published>2026-12-28T11:08:20+08:00</published>
+        <author>
+            <name>蚊子的前端博客</name>
+            <uri>https://www.xiabingbao.com</uri>
+        </author>
+        <summary type="text"><![CDATA[如果让我来重新设计身份证]]></summary>
     </entry>
         <entry>
         <title>嘴毒的人，往往心最善</title>
@@ -2156,38 +2255,5 @@
             <uri>https://www.vinking.top</uri>
         </author>
         <summary type="text"><![CDATA[给 Lucide 图标加上更好的过渡动画]]></summary>
-    </entry>
-        <entry>
-        <title>2027 会变好的</title>
-        <id>188639</id>
-        <link href="https://re.karlbaey.top/articles/rocky-road/am-i-better-in-2026/?utm_source=blogfinder" />
-        <published>2026-12-27T02:47:26+08:00</published>
-        <author>
-            <name>Jerry Karlbaey</name>
-            <uri>https://re.karlbaey.top</uri>
-        </author>
-        <summary type="text"><![CDATA[2027 会变好的]]></summary>
-    </entry>
-        <entry>
-        <title>某 AI 生图网站（R18）无限薅羊毛研究失败</title>
-        <id>188608</id>
-        <link href="https://www.liesauer.net/blog/post/1075.html?utm_source=blogfinder" />
-        <published>2026-12-27T00:56:25+08:00</published>
-        <author>
-            <name>LiesAuer&#039;s Blog</name>
-            <uri>https://www.liesauer.net</uri>
-        </author>
-        <summary type="text"><![CDATA[某 AI 生图网站（R18）无限薅羊毛研究失败]]></summary>
-    </entry>
-        <entry>
-        <title>Muse 这 16 美元花得还挺值</title>
-        <id>188610</id>
-        <link href="https://jdzhao.com/muse-16-dollars-worth-it/?utm_source=blogfinder" />
-        <published>2026-12-27T00:45:20+08:00</published>
-        <author>
-            <name>重光阁</name>
-            <uri>https://jdzhao.com</uri>
-        </author>
-        <summary type="text"><![CDATA[Muse 这 16 美元花得还挺值]]></summary>
     </entry>
     </feed>
