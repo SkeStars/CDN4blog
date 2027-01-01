@@ -11,7 +11,84 @@
         <email>zzxworld@163.com</email>
         <uri>https://www.zzxworld.com</uri>
     </author>
-    <updated>2027-01-01T23:02:46+08:00</updated>
+    <updated>2027-01-02T06:04:10+08:00</updated>
+        <entry>
+        <title>给 Twikoo 评论区请一位 AI 助手</title>
+        <id>189668</id>
+        <link href="https://blog.gogei.top/posts/f782fa96/?utm_source=blogfinder" />
+        <published>2027-01-02T02:25:00+08:00</published>
+        <author>
+            <name>Gogei 的静默日志</name>
+            <uri>https://blog.gogei.top</uri>
+        </author>
+        <summary type="text"><![CDATA[给 Twikoo 评论区请一位 AI 助手]]></summary>
+    </entry>
+        <entry>
+        <title>2026：折腾、出发，再把想法慢慢做成现实</title>
+        <id>189654</id>
+        <link href="https://wangxinyang.top/archives/2026-zhe-teng-chu-fa-zai-ba-xiang-fa-man-man-zuo-cheng-xian-shi?utm_source=blogfinder" />
+        <published>2027-01-02T01:55:36+08:00</published>
+        <author>
+            <name>Wangxinyang</name>
+            <uri>https://wangxinyang.top</uri>
+        </author>
+        <summary type="text"><![CDATA[2026：折腾、出发，再把想法慢慢做成现实]]></summary>
+    </entry>
+        <entry>
+        <title>2026 年 12 月，这个博客改过的页面</title>
+        <id>189655</id>
+        <link href="https://daoyuchan.com/blog/december-2026-pages/?utm_source=blogfinder" />
+        <published>2027-01-02T00:20:00+08:00</published>
+        <author>
+            <name>道与的不拆笔记</name>
+            <uri>https://daoyuchan.com</uri>
+        </author>
+        <summary type="text"><![CDATA[2026 年 12 月，这个博客改过的页面]]></summary>
+    </entry>
+        <entry>
+        <title>迎新跑 2027</title>
+        <id>189641</id>
+        <link href="https://hux.ink/posts/run-into-2027/?utm_source=blogfinder" />
+        <published>2027-01-01T23:53:41+08:00</published>
+        <author>
+            <name>Counting Stars</name>
+            <uri>https://hux.ink</uri>
+        </author>
+        <summary type="text"><![CDATA[迎新跑 2027]]></summary>
+    </entry>
+        <entry>
+        <title>Windows 资源管理器右键文件卡死：定位 SystemSettings.exe 跨进程阻塞</title>
+        <id>189656</id>
+        <link href="https://kexitu.com/blog/file-explorer-freezes-when-right-clicking-files-in-Windows?utm_source=blogfinder" />
+        <published>2027-01-01T23:49:00+08:00</published>
+        <author>
+            <name>柯希兔</name>
+            <uri>https://kexitu.com</uri>
+        </author>
+        <summary type="text"><![CDATA[Windows 资源管理器右键文件卡死：定位 SystemSettings.exe 跨进程阻塞]]></summary>
+    </entry>
+        <entry>
+        <title>[安全周报] 中国支付机构迎来 AI 辅助攻击浪潮，Webmin 未认证伪造登录拿 root、Dokploy 部署注入，蜜罐观测到下载执行投递链（2026-12-28）</title>
+        <id>189649</id>
+        <link href="https://www.paddysun.top/archives/5787?utm_source=blogfinder" />
+        <published>2027-01-01T23:39:34+08:00</published>
+        <author>
+            <name>Under the Sun with Paddy</name>
+            <uri>https://www.paddysun.top</uri>
+        </author>
+        <summary type="text"><![CDATA[[安全周报] 中国支付机构迎来 AI 辅助攻击浪潮，Webmin 未认证伪造登录拿 root、Dokploy 部署注入，蜜罐观测到下载执行投递链（2026-12-28）]]></summary>
+    </entry>
+        <entry>
+        <title>日更的停止</title>
+        <id>189648</id>
+        <link href="https://yuehuiserendipity.com/2027/01/01/the-end-of-daily-posting/?utm_source=blogfinder" />
+        <published>2027-01-01T22:32:56+08:00</published>
+        <author>
+            <name>月晖</name>
+            <uri>https://yuehuiserendipity.com</uri>
+        </author>
+        <summary type="text"><![CDATA[日更的停止]]></summary>
+    </entry>
         <entry>
         <title>日更的停止</title>
         <id>189635</id>
@@ -22,6 +99,28 @@
             <uri>https://yuehuiserendipity.com</uri>
         </author>
         <summary type="text"><![CDATA[日更的停止]]></summary>
+    </entry>
+        <entry>
+        <title>学校的文创，有点泛滥了</title>
+        <id>189637</id>
+        <link href="https://fxpai.com/article/xuexiaodewenchuangyoudianfanlanle?utm_source=blogfinder" />
+        <published>2027-01-01T21:47:02+08:00</published>
+        <author>
+            <name>非学·派</name>
+            <uri>https://fxpai.com</uri>
+        </author>
+        <summary type="text"><![CDATA[学校的文创，有点泛滥了]]></summary>
+    </entry>
+        <entry>
+        <title>为了少翻几本规范，我给自己做了个给排水规范库</title>
+        <id>189638</id>
+        <link href="https://fxpai.com/article/water-design-code-library?utm_source=blogfinder" />
+        <published>2027-01-01T21:42:22+08:00</published>
+        <author>
+            <name>非学·派</name>
+            <uri>https://fxpai.com</uri>
+        </author>
+        <summary type="text"><![CDATA[为了少翻几本规范，我给自己做了个给排水规范库]]></summary>
     </entry>
         <entry>
         <title>UBI</title>
@@ -44,6 +143,50 @@
             <uri>https://ztgdblog.icu</uri>
         </author>
         <summary type="text"><![CDATA[27年的第一天]]></summary>
+    </entry>
+        <entry>
+        <title>新年好</title>
+        <id>189645</id>
+        <link href="https://blog.solazy.me/20270101/?utm_source=blogfinder" />
+        <published>2027-01-01T21:20:00+08:00</published>
+        <author>
+            <name>So!azy</name>
+            <uri>https://blog.solazy.me</uri>
+        </author>
+        <summary type="text"><![CDATA[新年好]]></summary>
+    </entry>
+        <entry>
+        <title>魔法对冲的独立博客，是否还有意义</title>
+        <id>189639</id>
+        <link href="https://fxpai.com/article/mofaduichongdedulibokewoshifouhaiyouyiyi?utm_source=blogfinder" />
+        <published>2027-01-01T21:12:30+08:00</published>
+        <author>
+            <name>非学·派</name>
+            <uri>https://fxpai.com</uri>
+        </author>
+        <summary type="text"><![CDATA[魔法对冲的独立博客，是否还有意义]]></summary>
+    </entry>
+        <entry>
+        <title>修修补补又一年——2027 年元旦感言</title>
+        <id>189640</id>
+        <link href="https://fxpai.com/article/xiububuyouyinian-2027nianyuandanganyan?utm_source=blogfinder" />
+        <published>2027-01-01T21:03:30+08:00</published>
+        <author>
+            <name>非学·派</name>
+            <uri>https://fxpai.com</uri>
+        </author>
+        <summary type="text"><![CDATA[修修补补又一年——2027 年元旦感言]]></summary>
+    </entry>
+        <entry>
+        <title>2026年度总结及2027年度展望</title>
+        <id>189652</id>
+        <link href="https://likeit.dev/posts/%E7%94%9F%E6%B4%BB/2026-annual-review-and-2027-outlook/?utm_source=blogfinder" />
+        <published>2027-01-01T21:00:00+08:00</published>
+        <author>
+            <name>蓝色的海角</name>
+            <uri>https://likeit.dev</uri>
+        </author>
+        <summary type="text"><![CDATA[2026年度总结及2027年度展望]]></summary>
     </entry>
         <entry>
         <title>阳历与农历的新年之争</title>
@@ -110,6 +253,17 @@
             <uri>https://30b.top</uri>
         </author>
         <summary type="text"><![CDATA[来自邻居的节礼]]></summary>
+    </entry>
+        <entry>
+        <title>WorkBuddy元旦期间模型免费啦~</title>
+        <id>189643</id>
+        <link href="https://blog.lichenghao.cn/article/6h7w9rnt1g9p?utm_source=blogfinder" />
+        <published>2027-01-01T18:58:04+08:00</published>
+        <author>
+            <name>故事的程序猿</name>
+            <uri>https://blog.lichenghao.cn</uri>
+        </author>
+        <summary type="text"><![CDATA[WorkBuddy元旦期间模型免费啦~]]></summary>
     </entry>
         <entry>
         <title>站在跨年之后，我在想——我们为什么还需要博客</title>
@@ -211,6 +365,17 @@
         <summary type="text"><![CDATA[回了一趟老家]]></summary>
     </entry>
         <entry>
+        <title>大睡 · 去TMD RSS</title>
+        <id>189646</id>
+        <link href="https://lifelonglearn.ing/rest-and-simplify?utm_source=blogfinder" />
+        <published>2027-01-01T16:57:14+08:00</published>
+        <author>
+            <name>奶爸博客</name>
+            <uri>https://lifelonglearn.ing</uri>
+        </author>
+        <summary type="text"><![CDATA[大睡 · 去TMD RSS]]></summary>
+    </entry>
+        <entry>
         <title>活着就好！</title>
         <id>189548</id>
         <link href="https://ichov.com/blog/huozhejiuhao.html?utm_source=blogfinder" />
@@ -231,6 +396,17 @@
             <uri>https://yufm.com</uri>
         </author>
         <summary type="text"><![CDATA[新年快乐！]]></summary>
+    </entry>
+        <entry>
+        <title>佳 2026</title>
+        <id>189651</id>
+        <link href="https://z.arlmy.me/posts/YearlyBest/YearlyBest_2026/?utm_source=blogfinder" />
+        <published>2027-01-01T16:06:00+08:00</published>
+        <author>
+            <name>素生</name>
+            <uri>https://z.arlmy.me</uri>
+        </author>
+        <summary type="text"><![CDATA[佳 2026]]></summary>
     </entry>
         <entry>
         <title>2026回望</title>
@@ -365,6 +541,17 @@
         <summary type="text"><![CDATA[片刻：2027 新年快乐！整点烟花看看]]></summary>
     </entry>
         <entry>
+        <title>BlogsClub发来的2026年度回忆</title>
+        <id>189650</id>
+        <link href="https://whitebear.im/archives/38/?utm_source=blogfinder" />
+        <published>2027-01-01T11:39:00+08:00</published>
+        <author>
+            <name>I&#039;m WhiteBear</name>
+            <uri>https://whitebear.im</uri>
+        </author>
+        <summary type="text"><![CDATA[BlogsClub发来的2026年度回忆]]></summary>
+    </entry>
+        <entry>
         <title>2027 新年快乐，不卷了</title>
         <id>189565</id>
         <link href="https://dreams.plus/blog/2027/0001-xin-nian-kuai-le-bu-juan-le?utm_source=blogfinder" />
@@ -374,6 +561,28 @@
             <uri>https://dreams.plus</uri>
         </author>
         <summary type="text"><![CDATA[2027 新年快乐，不卷了]]></summary>
+    </entry>
+        <entry>
+        <title>2026年年度总结</title>
+        <id>189647</id>
+        <link href="https://lcrworld.xyz/articles/91?utm_source=blogfinder" />
+        <published>2027-01-01T10:37:56+08:00</published>
+        <author>
+            <name>lcrworld&#039;s Blog</name>
+            <uri>https://lcrworld.xyz</uri>
+        </author>
+        <summary type="text"><![CDATA[2026年年度总结]]></summary>
+    </entry>
+        <entry>
+        <title>意已决，慢慢来</title>
+        <id>189644</id>
+        <link href="http://etom.top/archives/so312.html?utm_source=blogfinder" />
+        <published>2027-01-01T10:37:00+08:00</published>
+        <author>
+            <name>浮生事</name>
+            <uri>http://etom.top</uri>
+        </author>
+        <summary type="text"><![CDATA[意已决，慢慢来]]></summary>
     </entry>
         <entry>
         <title>Magento Golang 版本更换域名的操作流程</title>
@@ -451,6 +660,17 @@
             <uri>https://www.huluohu.com</uri>
         </author>
         <summary type="text"><![CDATA[🆕 SnowAir 轻雪 v0.1.37-lite 更新，本机 AI 客户端能直接调用截图和贴图了！]]></summary>
+    </entry>
+        <entry>
+        <title>2026 年个人总结</title>
+        <id>189636</id>
+        <link href="https://blog.devtang.com/2027/01/01/2026-summary/?utm_source=blogfinder" />
+        <published>2027-01-01T10:00:00+08:00</published>
+        <author>
+            <name>唐巧的博客</name>
+            <uri>https://blog.devtang.com</uri>
+        </author>
+        <summary type="text"><![CDATA[2026 年个人总结]]></summary>
     </entry>
         <entry>
         <title>目前人类的幻觉率是多少？</title>
@@ -550,6 +770,17 @@
             <uri>https://www.seis-jun.xyz/</uri>
         </author>
         <summary type="text"><![CDATA[善战者]]></summary>
+    </entry>
+        <entry>
+        <title>2026年终总结与展望</title>
+        <id>189667</id>
+        <link href="https://easyf12.top/posts/2497499e/?utm_source=blogfinder" />
+        <published>2027-01-01T07:26:50+08:00</published>
+        <author>
+            <name>一蓑烟雨的博客</name>
+            <uri>https://easyf12.top</uri>
+        </author>
+        <summary type="text"><![CDATA[2026年终总结与展望]]></summary>
     </entry>
         <entry>
         <title>用Docker部署Dujiao-Next数字商品售货系统</title>
@@ -759,6 +990,17 @@
             <uri>https://www.izhailong.com</uri>
         </author>
         <summary type="text"><![CDATA[保持热爱，奔赴山海——写给落幕的2026，也写给正在路上的2027]]></summary>
+    </entry>
+        <entry>
+        <title>我的 2026 —— 从 A 到 Z</title>
+        <id>189642</id>
+        <link href="https://blog.liuzhen932.top/posts/back-2026/?utm_source=blogfinder" />
+        <published>2027-01-01T00:00:00+08:00</published>
+        <author>
+            <name>liuzhen932 的小窝</name>
+            <uri>https://blog.liuzhen932.top</uri>
+        </author>
+        <summary type="text"><![CDATA[我的 2026 —— 从 A 到 Z]]></summary>
     </entry>
         <entry>
         <title>元旦快乐！</title>
@@ -1144,6 +1386,17 @@
             <uri>https://www.pgoj.top</uri>
         </author>
         <summary type="text"><![CDATA[后人附会的《醒事诗》]]></summary>
+    </entry>
+        <entry>
+        <title>试图使用 BashBlog</title>
+        <id>189653</id>
+        <link href="https://re.karlbaey.top/articles/tinkering/try-bashblog/?utm_source=blogfinder" />
+        <published>2026-12-31T19:25:38+08:00</published>
+        <author>
+            <name>Jerry Karlbaey</name>
+            <uri>https://re.karlbaey.top</uri>
+        </author>
+        <summary type="text"><![CDATA[试图使用 BashBlog]]></summary>
     </entry>
         <entry>
         <title>剧版哈利·波特上映随想</title>
@@ -2948,126 +3201,5 @@
             <uri>https://d-d.design</uri>
         </author>
         <summary type="text"><![CDATA[她知道你喜欢她]]></summary>
-    </entry>
-        <entry>
-        <title>软件为谁而造</title>
-        <id>189244</id>
-        <link href="https://nocoding.life/archives/who-is-software-for?utm_source=blogfinder" />
-        <published>2026-12-30T04:56:23+08:00</published>
-        <author>
-            <name>No Coding Life</name>
-            <uri>https://nocoding.life</uri>
-        </author>
-        <summary type="text"><![CDATA[软件为谁而造]]></summary>
-    </entry>
-        <entry>
-        <title>学习笔记：做个黑洞</title>
-        <id>189251</id>
-        <link href="https://www.redonleft.com/%e8%99%9a%e5%b9%bb%e5%bc%95%e6%93%8e%e5%ad%a6%e4%b9%a0%e7%ac%94%e8%ae%b0%ef%bc%9a%e5%81%9a%e4%b8%aa%e9%bb%91%e6%b4%9e/?utm_source=blogfinder" />
-        <published>2026-12-30T04:27:29+08:00</published>
-        <author>
-            <name>左半红印的领域</name>
-            <uri>https://www.redonleft.com/</uri>
-        </author>
-        <summary type="text"><![CDATA[学习笔记：做个黑洞]]></summary>
-    </entry>
-        <entry>
-        <title>十年之约 2026 年终总结：AI 写得这么快，人写的放哪儿</title>
-        <id>188949</id>
-        <link href="https://lastone.art/foreverblog-2026-review/?utm_source=blogfinder" />
-        <published>2026-12-30T00:52:54+08:00</published>
-        <author>
-            <name>一稿计划</name>
-            <uri>https://lastone.art</uri>
-        </author>
-        <summary type="text"><![CDATA[十年之约 2026 年终总结：AI 写得这么快，人写的放哪儿]]></summary>
-    </entry>
-        <entry>
-        <title>2027年计划</title>
-        <id>189243</id>
-        <link href="https://blog.pursuitus.com/plan-of-2027.html?utm_source=blogfinder" />
-        <published>2026-12-30T00:37:25+08:00</published>
-        <author>
-            <name>Ouroboros</name>
-            <uri>https://blog.pursuitus.com</uri>
-        </author>
-        <summary type="text"><![CDATA[2027年计划]]></summary>
-    </entry>
-        <entry>
-        <title>我懵逼了</title>
-        <id>189275</id>
-        <link href="https://hjyl.org/confused-more/?utm_source=blogfinder" />
-        <published>2026-12-30T00:15:34+08:00</published>
-        <author>
-            <name>皇家元林</name>
-            <uri>https://hjyl.org</uri>
-        </author>
-        <summary type="text"><![CDATA[我懵逼了]]></summary>
-    </entry>
-        <entry>
-        <title>2026年度总结</title>
-        <id>188964</id>
-        <link href="https://whitebear.im/archives/36/?utm_source=blogfinder" />
-        <published>2026-12-30T00:09:23+08:00</published>
-        <author>
-            <name>I&#039;m WhiteBear</name>
-            <uri>https://whitebear.im</uri>
-        </author>
-        <summary type="text"><![CDATA[2026年度总结]]></summary>
-    </entry>
-        <entry>
-        <title>我让 AI 做了个公众号发布 Skill：排版、成图、推草稿箱全流程开源</title>
-        <id>189230</id>
-        <link href="https://blog.diqigan.cn/posts/coding/ai/publish-to-wxmp-skill.html?utm_source=blogfinder" />
-        <published>2026-12-30T00:00:10+08:00</published>
-        <author>
-            <name>Seven&#039;s blog</name>
-            <uri>https://blog.diqigan.cn</uri>
-        </author>
-        <summary type="text"><![CDATA[我让 AI 做了个公众号发布 Skill：排版、成图、推草稿箱全流程开源]]></summary>
-    </entry>
-        <entry>
-        <title>《查拉图斯特拉如是说》36 集视频笔记：重点与重复</title>
-        <id>189295</id>
-        <link href="https://lucifer.ren/blog/2026/12/30/zarathustra-video-notes/?utm_source=blogfinder" />
-        <published>2026-12-30T00:00:00+08:00</published>
-        <author>
-            <name>lucifer的网络博客</name>
-            <uri>https://lucifer.ren/blog/</uri>
-        </author>
-        <summary type="text"><![CDATA[《查拉图斯特拉如是说》36 集视频笔记：重点与重复]]></summary>
-    </entry>
-        <entry>
-        <title>2026自由行：北京篇（上）</title>
-        <id>188943</id>
-        <link href="https://www.youdiandongxi.com/article/travel-to-beijing-1.html?utm_source=blogfinder" />
-        <published>2026-12-30T00:00:00+08:00</published>
-        <author>
-            <name>有点东西</name>
-            <uri>https://www.youdiandongxi.com</uri>
-        </author>
-        <summary type="text"><![CDATA[2026自由行：北京篇（上）]]></summary>
-    </entry>
-        <entry>
-        <title>抽粪</title>
-        <id>188941</id>
-        <link href="https://ltmltm.cn/bk/1527.html?utm_source=blogfinder" />
-        <published>2026-12-29T23:47:53+08:00</published>
-        <author>
-            <name>因为很想念</name>
-            <uri>https://ltmltm.cn/bk</uri>
-        </author>
-        <summary type="text"><![CDATA[抽粪]]></summary>
-    </entry>
-        <entry>
-        <title>不开 TUN，我这样解决 Orca 在 macOS 和 Manjaro 上的代理问题</title>
-        <id>188938</id>
-        <link href="https://blog.diqigan.cn/posts/coding/ai/orca-proxy-without-tun.html?utm_source=blogfinder" />
-        <published>2026-12-29T23:42:00+08:00</published>
-        <author>
-            <name>Seven&#039;s blog</name>
-            <uri>https://blog.diqigan.cn</uri>
-        </author>
-        <summary type="text"><![CDATA[不开 TUN，我这样解决 Orca 在 macOS 和 Manjaro 上的代理问题]]></summary>
     </entry>
     </feed>
