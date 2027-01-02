@@ -11,7 +11,282 @@
         <email>zzxworld@163.com</email>
         <uri>https://www.zzxworld.com</uri>
     </author>
-    <updated>2027-01-02T06:04:10+08:00</updated>
+    <updated>2027-01-02T13:02:23+08:00</updated>
+        <entry>
+        <title>Smooth：重塑 Windows11 桌面体验的开源外壳工具</title>
+        <id>189727</id>
+        <link href="https://blog.fufu520.cn/archives/01a2d4af-4324-71bb-ad02-233092c4980b?utm_source=blogfinder" />
+        <published>2027-01-02T12:47:30+08:00</published>
+        <author>
+            <name>fufu の小窝</name>
+            <uri>https://blog.fufu520.cn</uri>
+        </author>
+        <summary type="text"><![CDATA[Smooth：重塑 Windows11 桌面体验的开源外壳工具]]></summary>
+    </entry>
+        <entry>
+        <title>丙午想法复盘</title>
+        <id>189725</id>
+        <link href="https://blog.cytrogen.icu/posts/de47.html?utm_source=blogfinder" />
+        <published>2027-01-02T11:50:00+08:00</published>
+        <author>
+            <name>Cytrogen&#039;s Blog</name>
+            <uri>https://blog.cytrogen.icu</uri>
+        </author>
+        <summary type="text"><![CDATA[丙午想法复盘]]></summary>
+    </entry>
+        <entry>
+        <title>Sheep5摄影习作：阳台上的花</title>
+        <id>189722</id>
+        <link href="https://sheep5.net/archives/27010211?utm_source=blogfinder" />
+        <published>2027-01-02T11:25:00+08:00</published>
+        <author>
+            <name>Sheep5</name>
+            <uri>https://sheep5.net</uri>
+        </author>
+        <summary type="text"><![CDATA[Sheep5摄影习作：阳台上的花]]></summary>
+    </entry>
+        <entry>
+        <title>🆕 Winc 0.4.408更新，两个标签页能对比，大文件边加载边改！</title>
+        <id>189716</id>
+        <link href="https://www.huluohu.com/posts/3204/?utm_source=blogfinder" />
+        <published>2027-01-02T11:07:31+08:00</published>
+        <author>
+            <name>胡萝虎的博客</name>
+            <uri>https://www.huluohu.com</uri>
+        </author>
+        <summary type="text"><![CDATA[🆕 Winc 0.4.408更新，两个标签页能对比，大文件边加载边改！]]></summary>
+    </entry>
+        <entry>
+        <title>🆕 PPT Master v8.6.0更新，18套开源字体自动嵌进PPT，换电脑不跑版！</title>
+        <id>189717</id>
+        <link href="https://www.huluohu.com/posts/3202/?utm_source=blogfinder" />
+        <published>2027-01-02T11:07:28+08:00</published>
+        <author>
+            <name>胡萝虎的博客</name>
+            <uri>https://www.huluohu.com</uri>
+        </author>
+        <summary type="text"><![CDATA[🆕 PPT Master v8.6.0更新，18套开源字体自动嵌进PPT，换电脑不跑版！]]></summary>
+    </entry>
+        <entry>
+        <title>🆕 Actual Budget v27.1.0更新，侧边栏能按账户分组，手机记账换计算器键盘！</title>
+        <id>189718</id>
+        <link href="https://www.huluohu.com/posts/3200/?utm_source=blogfinder" />
+        <published>2027-01-02T11:07:26+08:00</published>
+        <author>
+            <name>胡萝虎的博客</name>
+            <uri>https://www.huluohu.com</uri>
+        </author>
+        <summary type="text"><![CDATA[🆕 Actual Budget v27.1.0更新，侧边栏能按账户分组，手机记账换计算器键盘！]]></summary>
+    </entry>
+        <entry>
+        <title>🆕 Vibe 3.5.0更新，专名能教它认对，转写时还能接着干别的！</title>
+        <id>189719</id>
+        <link href="https://www.huluohu.com/posts/3198/?utm_source=blogfinder" />
+        <published>2027-01-02T11:07:24+08:00</published>
+        <author>
+            <name>胡萝虎的博客</name>
+            <uri>https://www.huluohu.com</uri>
+        </author>
+        <summary type="text"><![CDATA[🆕 Vibe 3.5.0更新，专名能教它认对，转写时还能接着干别的！]]></summary>
+    </entry>
+        <entry>
+        <title>🆕 Yuvomi v2.105.0更新，Claude、ChatGPT能连进来管任务日历了！</title>
+        <id>189720</id>
+        <link href="https://www.huluohu.com/posts/3196/?utm_source=blogfinder" />
+        <published>2027-01-02T11:07:22+08:00</published>
+        <author>
+            <name>胡萝虎的博客</name>
+            <uri>https://www.huluohu.com</uri>
+        </author>
+        <summary type="text"><![CDATA[🆕 Yuvomi v2.105.0更新，Claude、ChatGPT能连进来管任务日历了！]]></summary>
+    </entry>
+        <entry>
+        <title>🆕 ALTRun 2027.01.02更新，内置截图录屏，按PrintScreen就能截图标注贴图！</title>
+        <id>189721</id>
+        <link href="https://www.huluohu.com/posts/3194/?utm_source=blogfinder" />
+        <published>2027-01-02T11:07:18+08:00</published>
+        <author>
+            <name>胡萝虎的博客</name>
+            <uri>https://www.huluohu.com</uri>
+        </author>
+        <summary type="text"><![CDATA[🆕 ALTRun 2027.01.02更新，内置截图录屏，按PrintScreen就能截图标注贴图！]]></summary>
+    </entry>
+        <entry>
+        <title>Gonic + OpenList 搭建私人音乐库</title>
+        <id>189713</id>
+        <link href="https://blog.zero-soft.org/349.html?utm_source=blogfinder" />
+        <published>2027-01-02T10:49:00+08:00</published>
+        <author>
+            <name>叶彩 Blog</name>
+            <uri>https://blog.zero-soft.org</uri>
+        </author>
+        <summary type="text"><![CDATA[Gonic + OpenList 搭建私人音乐库]]></summary>
+    </entry>
+        <entry>
+        <title>好消息：左膝复查结果出来了</title>
+        <id>189723</id>
+        <link href="https://sheep5.net/archives/27010210?utm_source=blogfinder" />
+        <published>2027-01-02T10:23:00+08:00</published>
+        <author>
+            <name>Sheep5</name>
+            <uri>https://sheep5.net</uri>
+        </author>
+        <summary type="text"><![CDATA[好消息：左膝复查结果出来了]]></summary>
+    </entry>
+        <entry>
+        <title>A GTX 1650 Unlocked to 2,304 Cores, as Many as an RTX 2070</title>
+        <id>189704</id>
+        <link href="https://www.huluohu.com/posts/3192/?utm_source=blogfinder" />
+        <published>2027-01-02T10:13:52+08:00</published>
+        <author>
+            <name>胡萝虎的博客</name>
+            <uri>https://www.huluohu.com</uri>
+        </author>
+        <summary type="text"><![CDATA[A GTX 1650 Unlocked to 2,304 Cores, as Many as an RTX 2070]]></summary>
+    </entry>
+        <entry>
+        <title>🔓 GTX 1650解锁出2304个核心，藏着的性能打开了</title>
+        <id>189705</id>
+        <link href="https://www.huluohu.com/posts/3190/?utm_source=blogfinder" />
+        <published>2027-01-02T10:12:31+08:00</published>
+        <author>
+            <name>胡萝虎的博客</name>
+            <uri>https://www.huluohu.com</uri>
+        </author>
+        <summary type="text"><![CDATA[🔓 GTX 1650解锁出2304个核心，藏着的性能打开了]]></summary>
+    </entry>
+        <entry>
+        <title>Taskling: Free Desktop App That Runs Several Coding Agents at Once</title>
+        <id>189706</id>
+        <link href="https://www.huluohu.com/posts/3189/?utm_source=blogfinder" />
+        <published>2027-01-02T10:10:16+08:00</published>
+        <author>
+            <name>胡萝虎的博客</name>
+            <uri>https://www.huluohu.com</uri>
+        </author>
+        <summary type="text"><![CDATA[Taskling: Free Desktop App That Runs Several Coding Agents at Once]]></summary>
+    </entry>
+        <entry>
+        <title>🖥️ Taskling：免费桌面软件，几个AI同时写代码不打架</title>
+        <id>189707</id>
+        <link href="https://www.huluohu.com/posts/3187/?utm_source=blogfinder" />
+        <published>2027-01-02T10:09:13+08:00</published>
+        <author>
+            <name>胡萝虎的博客</name>
+            <uri>https://www.huluohu.com</uri>
+        </author>
+        <summary type="text"><![CDATA[🖥️ Taskling：免费桌面软件，几个AI同时写代码不打架]]></summary>
+    </entry>
+        <entry>
+        <title>OpenAI Drops 55 Math Papers on New Year&#039;s Eve, Grand Riemann Included</title>
+        <id>189708</id>
+        <link href="https://www.huluohu.com/posts/3186/?utm_source=blogfinder" />
+        <published>2027-01-02T10:07:05+08:00</published>
+        <author>
+            <name>胡萝虎的博客</name>
+            <uri>https://www.huluohu.com</uri>
+        </author>
+        <summary type="text"><![CDATA[OpenAI Drops 55 Math Papers on New Year&#039;s Eve, Grand Riemann Included]]></summary>
+    </entry>
+        <entry>
+        <title>📐 OpenAI跨年扔出55篇数学论文，黎曼猜想也在里面</title>
+        <id>189709</id>
+        <link href="https://www.huluohu.com/posts/3184/?utm_source=blogfinder" />
+        <published>2027-01-02T10:06:14+08:00</published>
+        <author>
+            <name>胡萝虎的博客</name>
+            <uri>https://www.huluohu.com</uri>
+        </author>
+        <summary type="text"><![CDATA[📐 OpenAI跨年扔出55篇数学论文，黎曼猜想也在里面]]></summary>
+    </entry>
+        <entry>
+        <title>旧年，与做个有趣的人</title>
+        <id>189692</id>
+        <link href="https://mobius.blog/27608.html?utm_source=blogfinder" />
+        <published>2027-01-02T09:54:25+08:00</published>
+        <author>
+            <name>莫比乌斯</name>
+            <uri>https://mobius.blog</uri>
+        </author>
+        <summary type="text"><![CDATA[旧年，与做个有趣的人]]></summary>
+    </entry>
+        <entry>
+        <title>用过的智能手机系列</title>
+        <id>189703</id>
+        <link href="https://www.lindongfang.top/archives/2762/?utm_source=blogfinder" />
+        <published>2027-01-02T09:51:00+08:00</published>
+        <author>
+            <name>游子微博</name>
+            <uri>https://www.lindongfang.top</uri>
+        </author>
+        <summary type="text"><![CDATA[用过的智能手机系列]]></summary>
+    </entry>
+        <entry>
+        <title>MC服务器（公益服）</title>
+        <id>189702</id>
+        <link href="https://suyihang15.com/MC%E6%9C%8D%E5%8A%A1%E5%99%A8%E5%85%AC%E7%9B%8A%E6%9C%8D/?utm_source=blogfinder" />
+        <published>2027-01-02T08:54:00+08:00</published>
+        <author>
+            <name>苏的小站</name>
+            <uri>https://suyihang15.com</uri>
+        </author>
+        <summary type="text"><![CDATA[MC服务器（公益服）]]></summary>
+    </entry>
+        <entry>
+        <title>Picgrep: Search Your Local Photos by What Is in Them, Free</title>
+        <id>189710</id>
+        <link href="https://www.huluohu.com/posts/3182/?utm_source=blogfinder" />
+        <published>2027-01-02T08:29:08+08:00</published>
+        <author>
+            <name>胡萝虎的博客</name>
+            <uri>https://www.huluohu.com</uri>
+        </author>
+        <summary type="text"><![CDATA[Picgrep: Search Your Local Photos by What Is in Them, Free]]></summary>
+    </entry>
+        <entry>
+        <title>🎵 Songloft：把本地曲库接进小爱音箱，喊一声就播，不用刷机</title>
+        <id>189711</id>
+        <link href="https://www.huluohu.com/posts/3171/?utm_source=blogfinder" />
+        <published>2027-01-02T08:00:56+08:00</published>
+        <author>
+            <name>胡萝虎的博客</name>
+            <uri>https://www.huluohu.com</uri>
+        </author>
+        <summary type="text"><![CDATA[🎵 Songloft：把本地曲库接进小爱音箱，喊一声就播，不用刷机]]></summary>
+    </entry>
+        <entry>
+        <title>按喇叭的司机</title>
+        <id>189670</id>
+        <link href="https://www.seis-jun.xyz/blog/2027-01-02-wait-for-greenlight.html?utm_source=blogfinder" />
+        <published>2027-01-02T07:59:43+08:00</published>
+        <author>
+            <name>SEISAMUSE</name>
+            <uri>https://www.seis-jun.xyz/</uri>
+        </author>
+        <summary type="text"><![CDATA[按喇叭的司机]]></summary>
+    </entry>
+        <entry>
+        <title>休息</title>
+        <id>189671</id>
+        <link href="https://www.seis-jun.xyz/blog/2027-01-02-rest.html?utm_source=blogfinder" />
+        <published>2027-01-02T07:40:43+08:00</published>
+        <author>
+            <name>SEISAMUSE</name>
+            <uri>https://www.seis-jun.xyz/</uri>
+        </author>
+        <summary type="text"><![CDATA[休息]]></summary>
+    </entry>
+        <entry>
+        <title>想法在丙午穷节迭代</title>
+        <id>189726</id>
+        <link href="https://blog.cytrogen.icu/posts/12e3.html?utm_source=blogfinder" />
+        <published>2027-01-02T06:42:00+08:00</published>
+        <author>
+            <name>Cytrogen&#039;s Blog</name>
+            <uri>https://blog.cytrogen.icu</uri>
+        </author>
+        <summary type="text"><![CDATA[想法在丙午穷节迭代]]></summary>
+    </entry>
         <entry>
         <title>给 Twikoo 评论区请一位 AI 助手</title>
         <id>189668</id>
@@ -57,6 +332,17 @@
         <summary type="text"><![CDATA[迎新跑 2027]]></summary>
     </entry>
         <entry>
+        <title>Zine#61 - 讓生活慢下來一些、Internet Friends、高能動性</title>
+        <id>189699</id>
+        <link href="https://taxodium.ink/61.html?utm_source=blogfinder" />
+        <published>2027-01-01T23:50:00+08:00</published>
+        <author>
+            <name>Taxodium</name>
+            <uri>https://taxodium.ink</uri>
+        </author>
+        <summary type="text"><![CDATA[Zine#61 - 讓生活慢下來一些、Internet Friends、高能動性]]></summary>
+    </entry>
+        <entry>
         <title>Windows 资源管理器右键文件卡死：定位 SystemSettings.exe 跨进程阻塞</title>
         <id>189656</id>
         <link href="https://kexitu.com/blog/file-explorer-freezes-when-right-clicking-files-in-Windows?utm_source=blogfinder" />
@@ -77,6 +363,28 @@
             <uri>https://www.paddysun.top</uri>
         </author>
         <summary type="text"><![CDATA[[安全周报] 中国支付机构迎来 AI 辅助攻击浪潮，Webmin 未认证伪造登录拿 root、Dokploy 部署注入，蜜罐观测到下载执行投递链（2026-12-28）]]></summary>
+    </entry>
+        <entry>
+        <title>好久没约饭，又去上海干饭了</title>
+        <id>189672</id>
+        <link href="https://chrison.cn/live/547.html?utm_source=blogfinder" />
+        <published>2027-01-01T23:30:39+08:00</published>
+        <author>
+            <name>目的地</name>
+            <uri>https://chrison.cn</uri>
+        </author>
+        <summary type="text"><![CDATA[好久没约饭，又去上海干饭了]]></summary>
+    </entry>
+        <entry>
+        <title>分享几张豆包生成的图片</title>
+        <id>189693</id>
+        <link href="https://luolt.cn/article/new-post-4.html?utm_source=blogfinder" />
+        <published>2027-01-01T23:10:49+08:00</published>
+        <author>
+            <name>寻梦日记</name>
+            <uri>http://luolt.cn</uri>
+        </author>
+        <summary type="text"><![CDATA[分享几张豆包生成的图片]]></summary>
     </entry>
         <entry>
         <title>日更的停止</title>
@@ -365,6 +673,17 @@
         <summary type="text"><![CDATA[回了一趟老家]]></summary>
     </entry>
         <entry>
+        <title>为何桌面台历至今未没落</title>
+        <id>189715</id>
+        <link href="https://jiangcl.com/5257?utm_source=blogfinder" />
+        <published>2027-01-01T17:02:17+08:00</published>
+        <author>
+            <name>蒙需</name>
+            <uri>https://jiangcl.com/</uri>
+        </author>
+        <summary type="text"><![CDATA[为何桌面台历至今未没落]]></summary>
+    </entry>
+        <entry>
         <title>大睡 · 去TMD RSS</title>
         <id>189646</id>
         <link href="https://lifelonglearn.ing/rest-and-simplify?utm_source=blogfinder" />
@@ -418,6 +737,17 @@
             <uri>https://1900.live</uri>
         </author>
         <summary type="text"><![CDATA[2026回望]]></summary>
+    </entry>
+        <entry>
+        <title>神仙也要走流程：《太白金星有点烦》读后感</title>
+        <id>189714</id>
+        <link href="https://blog.nastree.cn/post/life202701011541?utm_source=blogfinder" />
+        <published>2027-01-01T15:41:00+08:00</published>
+        <author>
+            <name>那是树</name>
+            <uri>https://blog.nastree.cn</uri>
+        </author>
+        <summary type="text"><![CDATA[神仙也要走流程：《太白金星有点烦》读后感]]></summary>
     </entry>
         <entry>
         <title>风骚律师s04e01</title>
@@ -739,6 +1069,17 @@
         <summary type="text"><![CDATA[可能只适合我自己的 RIME 配置 3]]></summary>
     </entry>
         <entry>
+        <title>过去的2026年终归还是好运多一点</title>
+        <id>189724</id>
+        <link href="https://qfsyj.com/20270101-2026.html?utm_source=blogfinder" />
+        <published>2027-01-01T09:18:00+08:00</published>
+        <author>
+            <name>不曾长大</name>
+            <uri>https://qfsyj.com</uri>
+        </author>
+        <summary type="text"><![CDATA[过去的2026年终归还是好运多一点]]></summary>
+    </entry>
+        <entry>
         <title>2026总结，告别不顺的一年</title>
         <id>189524</id>
         <link href="https://www.gujishe.com/archives/102.html?utm_source=blogfinder" />
@@ -759,6 +1100,17 @@
             <uri>https://blog.tangwudi.com</uri>
         </author>
         <summary type="text"><![CDATA[个人知识工程（三）：从博客文章到 LLM Wiki 的设计与实践]]></summary>
+    </entry>
+        <entry>
+        <title>心碎念 Part#2</title>
+        <id>189691</id>
+        <link href="https://kokosa.de/blogs/2027-01-01-whispers-02/?utm_source=blogfinder" />
+        <published>2027-01-01T08:00:00+08:00</published>
+        <author>
+            <name>Kokosa&#039;s Blog</name>
+            <uri>https://kokosa.de/blogs/</uri>
+        </author>
+        <summary type="text"><![CDATA[心碎念 Part#2]]></summary>
     </entry>
         <entry>
         <title>善战者</title>
@@ -992,6 +1344,17 @@
         <summary type="text"><![CDATA[保持热爱，奔赴山海——写给落幕的2026，也写给正在路上的2027]]></summary>
     </entry>
         <entry>
+        <title>折腾的不过分</title>
+        <id>189669</id>
+        <link href="https://xingtu.org/191.html?utm_source=blogfinder" />
+        <published>2027-01-01T00:00:00+08:00</published>
+        <author>
+            <name>星图博客</name>
+            <uri>https://xingtu.org</uri>
+        </author>
+        <summary type="text"><![CDATA[折腾的不过分]]></summary>
+    </entry>
+        <entry>
         <title>我的 2026 —— 从 A 到 Z</title>
         <id>189642</id>
         <link href="https://blog.liuzhen932.top/posts/back-2026/?utm_source=blogfinder" />
@@ -1067,6 +1430,17 @@
             <uri>https://slykiten.com</uri>
         </author>
         <summary type="text"><![CDATA[漫长的年末]]></summary>
+    </entry>
+        <entry>
+        <title>[I Am I 年度简报] — 且将新火试新茶</title>
+        <id>189675</id>
+        <link href="https://5ime.cn/hello-2027.html?utm_source=blogfinder" />
+        <published>2026-12-31T23:40:00+08:00</published>
+        <author>
+            <name>I Am I</name>
+            <uri>https://5ime.cn</uri>
+        </author>
+        <summary type="text"><![CDATA[[I Am I 年度简报] — 且将新火试新茶]]></summary>
     </entry>
         <entry>
         <title>熊猫小A: 有赢有输，收获挺多，困惑不少。还活着，还在意，还想要。</title>
@@ -1166,6 +1540,17 @@
             <uri>https://www.moeworld.top</uri>
         </author>
         <summary type="text"><![CDATA[2026-2027 元旦快乐!]]></summary>
+    </entry>
+        <entry>
+        <title>2026-12-31 22:34</title>
+        <id>189676</id>
+        <link href="https://suus.me/rambles/2026/12/20261231-223452/?utm_source=blogfinder" />
+        <published>2026-12-31T22:34:52+08:00</published>
+        <author>
+            <name>陌上浮生</name>
+            <uri>https://suus.me</uri>
+        </author>
+        <summary type="text"><![CDATA[2026-12-31 22:34]]></summary>
     </entry>
         <entry>
         <title>2026 回望 · 因为还有光【请在博客查看全文】</title>
@@ -1894,6 +2279,17 @@
         <summary type="text"><![CDATA[关于蔚县的正确读音/哩语化“略记”属性]]></summary>
     </entry>
         <entry>
+        <title>2026 年度复盘：旧项目、小工具和一点关于 AI 的想法</title>
+        <id>189712</id>
+        <link href="https://hejunjie.life/blog/s9ru5hty?utm_source=blogfinder" />
+        <published>2026-12-31T12:00:00+08:00</published>
+        <author>
+            <name>星河避难所</name>
+            <uri>https://hejunjie.life</uri>
+        </author>
+        <summary type="text"><![CDATA[2026 年度复盘：旧项目、小工具和一点关于 AI 的想法]]></summary>
+    </entry>
+        <entry>
         <title>2026年随笔摘要汇总</title>
         <id>189378</id>
         <link href="https://oheng.com/2026-journal-digest/?utm_source=blogfinder" />
@@ -2180,6 +2576,17 @@
         <summary type="text"><![CDATA[📱 iPadn：不用电脑不用越狱，iPhone上直接下IPA，多个区随心下载]]></summary>
     </entry>
         <entry>
+        <title>用 Cloudflare Tunnel 让手机随时用上电脑的 AI</title>
+        <id>189673</id>
+        <link href="https://wsdjeg.net/cloudflare-tunnel-chat-nvim-nova/?utm_source=blogfinder" />
+        <published>2026-12-31T08:00:00+08:00</published>
+        <author>
+            <name>Eric&#039;s Blog</name>
+            <uri>https://wsdjeg.net</uri>
+        </author>
+        <summary type="text"><![CDATA[用 Cloudflare Tunnel 让手机随时用上电脑的 AI]]></summary>
+    </entry>
+        <entry>
         <title>如何训练自己的twitter</title>
         <id>189580</id>
         <link href="https://explorenote.com/zh/blog/how-to-train-your-twitter/?utm_source=blogfinder" />
@@ -2442,6 +2849,17 @@
             <uri>https://cuixiping.com</uri>
         </author>
         <summary type="text"><![CDATA[给博客做了一份读者年度记忆]]></summary>
+    </entry>
+        <entry>
+        <title>2026-12-30 23:27</title>
+        <id>189677</id>
+        <link href="https://suus.me/rambles/2026/12/20261230-232738/?utm_source=blogfinder" />
+        <published>2026-12-30T23:27:38+08:00</published>
+        <author>
+            <name>陌上浮生</name>
+            <uri>https://suus.me</uri>
+        </author>
+        <summary type="text"><![CDATA[2026-12-30 23:27]]></summary>
     </entry>
         <entry>
         <title>南宁人民公园下午游</title>
@@ -2794,412 +3212,5 @@
             <uri>https://www.weisay.com/blog/</uri>
         </author>
         <summary type="text"><![CDATA[2026年终总结：生活还在继续，博客也在继续]]></summary>
-    </entry>
-        <entry>
-        <title>写给博友们的新年明信片</title>
-        <id>189261</id>
-        <link href="https://zhujay.com/talk/talk_detail.html?id=1314&amp;utm_source=blogfinder" />
-        <published>2026-12-30T12:52:51+08:00</published>
-        <author>
-            <name>朱小呆</name>
-            <uri>https://zhujay.com</uri>
-        </author>
-        <summary type="text"><![CDATA[写给博友们的新年明信片]]></summary>
-    </entry>
-        <entry>
-        <title>博客三周年：1096 天</title>
-        <id>189490</id>
-        <link href="https://blog.liseezn.top/1456.html/?utm_source=blogfinder" />
-        <published>2026-12-30T12:38:57+08:00</published>
-        <author>
-            <name>Liseezn&#039;blog</name>
-            <uri>https://blog.liseezn.top</uri>
-        </author>
-        <summary type="text"><![CDATA[博客三周年：1096 天]]></summary>
-    </entry>
-        <entry>
-        <title>Toots 451 2026 Dec.20 - Dec.26</title>
-        <id>189334</id>
-        <link href="https://z.arlmy.me/posts/MastodonArchives/2026/MastodonTootsArchives_20261226/?utm_source=blogfinder" />
-        <published>2026-12-30T11:59:27+08:00</published>
-        <author>
-            <name>素生</name>
-            <uri>https://z.arlmy.me</uri>
-        </author>
-        <summary type="text"><![CDATA[Toots 451 2026 Dec.20 - Dec.26]]></summary>
-    </entry>
-        <entry>
-        <title>Toots 450 2026 Dec.13 - Dec.19</title>
-        <id>189335</id>
-        <link href="https://z.arlmy.me/posts/MastodonArchives/2026/MastodonTootsArchives_20261219/?utm_source=blogfinder" />
-        <published>2026-12-30T11:57:27+08:00</published>
-        <author>
-            <name>素生</name>
-            <uri>https://z.arlmy.me</uri>
-        </author>
-        <summary type="text"><![CDATA[Toots 450 2026 Dec.13 - Dec.19]]></summary>
-    </entry>
-        <entry>
-        <title>四大名绣</title>
-        <id>189264</id>
-        <link href="https://www.seis-jun.xyz/blog/2026-12-30-four-famous-embroideries.html?utm_source=blogfinder" />
-        <published>2026-12-30T10:43:27+08:00</published>
-        <author>
-            <name>SEISAMUSE</name>
-            <uri>https://www.seis-jun.xyz/</uri>
-        </author>
-        <summary type="text"><![CDATA[四大名绣]]></summary>
-    </entry>
-        <entry>
-        <title>聊聊博客</title>
-        <id>189260</id>
-        <link href="http://www.xulog.cn/index.php?act=pl&amp;id=1266&amp;utm_source=blogfinder" />
-        <published>2026-12-30T10:22:06+08:00</published>
-        <author>
-            <name>徐建伟</name>
-            <uri>http://www.xulog.cn</uri>
-        </author>
-        <summary type="text"><![CDATA[聊聊博客]]></summary>
-    </entry>
-        <entry>
-        <title>新 logo 上线</title>
-        <id>189254</id>
-        <link href="https://sheanjohn.com/blog/post-50?utm_source=blogfinder" />
-        <published>2026-12-30T10:21:52+08:00</published>
-        <author>
-            <name>幻境·试验田</name>
-            <uri>https://sheanjohn.com</uri>
-        </author>
-        <summary type="text"><![CDATA[新 logo 上线]]></summary>
-    </entry>
-        <entry>
-        <title>🆕 Yuvomi v2.104.0更新，日历能按人分列看，菜谱还能从网页导入！</title>
-        <id>189235</id>
-        <link href="https://www.huluohu.com/posts/3120/?utm_source=blogfinder" />
-        <published>2026-12-30T10:14:47+08:00</published>
-        <author>
-            <name>胡萝虎的博客</name>
-            <uri>https://www.huluohu.com</uri>
-        </author>
-        <summary type="text"><![CDATA[🆕 Yuvomi v2.104.0更新，日历能按人分列看，菜谱还能从网页导入！]]></summary>
-    </entry>
-        <entry>
-        <title>🆕 Endurain v0.22.5更新，修好多线程服务器上活动文件全被拒的问题！</title>
-        <id>189236</id>
-        <link href="https://www.huluohu.com/posts/3118/?utm_source=blogfinder" />
-        <published>2026-12-30T10:14:45+08:00</published>
-        <author>
-            <name>胡萝虎的博客</name>
-            <uri>https://www.huluohu.com</uri>
-        </author>
-        <summary type="text"><![CDATA[🆕 Endurain v0.22.5更新，修好多线程服务器上活动文件全被拒的问题！]]></summary>
-    </entry>
-        <entry>
-        <title>🆕 Harper v3.5.0更新，桌面版新增 Apple Mail 支持（测试版）！</title>
-        <id>189237</id>
-        <link href="https://www.huluohu.com/posts/3116/?utm_source=blogfinder" />
-        <published>2026-12-30T10:14:43+08:00</published>
-        <author>
-            <name>胡萝虎的博客</name>
-            <uri>https://www.huluohu.com</uri>
-        </author>
-        <summary type="text"><![CDATA[🆕 Harper v3.5.0更新，桌面版新增 Apple Mail 支持（测试版）！]]></summary>
-    </entry>
-        <entry>
-        <title>🆕 WinRust v0.9.1更新，任务栏新增音量混音器，Steam等程序打不开的问题修好了！</title>
-        <id>189238</id>
-        <link href="https://www.huluohu.com/posts/3114/?utm_source=blogfinder" />
-        <published>2026-12-30T10:14:40+08:00</published>
-        <author>
-            <name>胡萝虎的博客</name>
-            <uri>https://www.huluohu.com</uri>
-        </author>
-        <summary type="text"><![CDATA[🆕 WinRust v0.9.1更新，任务栏新增音量混音器，Steam等程序打不开的问题修好了！]]></summary>
-    </entry>
-        <entry>
-        <title>🆕 Argus v0.10.1更新，桌面和任务栏监控能在预览里拖动分组、保存自己的样式！</title>
-        <id>189239</id>
-        <link href="https://www.huluohu.com/posts/3112/?utm_source=blogfinder" />
-        <published>2026-12-30T10:14:37+08:00</published>
-        <author>
-            <name>胡萝虎的博客</name>
-            <uri>https://www.huluohu.com</uri>
-        </author>
-        <summary type="text"><![CDATA[🆕 Argus v0.10.1更新，桌面和任务栏监控能在预览里拖动分组、保存自己的样式！]]></summary>
-    </entry>
-        <entry>
-        <title>2026年逝去的人</title>
-        <id>189265</id>
-        <link href="https://www.seis-jun.xyz/blog/2026-12-30-death-in-2026.html?utm_source=blogfinder" />
-        <published>2026-12-30T10:12:45+08:00</published>
-        <author>
-            <name>SEISAMUSE</name>
-            <uri>https://www.seis-jun.xyz/</uri>
-        </author>
-        <summary type="text"><![CDATA[2026年逝去的人]]></summary>
-    </entry>
-        <entry>
-        <title>没有 Claude 之后，我现在是怎么干活的</title>
-        <id>189290</id>
-        <link href="https://jdzhao.com/after-claude-workflow/?utm_source=blogfinder" />
-        <published>2026-12-30T10:10:36+08:00</published>
-        <author>
-            <name>重光阁</name>
-            <uri>https://jdzhao.com</uri>
-        </author>
-        <summary type="text"><![CDATA[没有 Claude 之后，我现在是怎么干活的]]></summary>
-    </entry>
-        <entry>
-        <title>无巧也能成书？</title>
-        <id>189270</id>
-        <link href="https://mobius.blog/27589.html?utm_source=blogfinder" />
-        <published>2026-12-30T10:09:11+08:00</published>
-        <author>
-            <name>莫比乌斯</name>
-            <uri>https://mobius.blog</uri>
-        </author>
-        <summary type="text"><![CDATA[无巧也能成书？]]></summary>
-    </entry>
-        <entry>
-        <title>再见，2026年</title>
-        <id>189247</id>
-        <link href="https://chidd.net/2026/12/30/bye-2026.html?utm_source=blogfinder" />
-        <published>2026-12-30T09:57:46+08:00</published>
-        <author>
-            <name>伪医生律师的博客</name>
-            <uri>https://chidd.net</uri>
-        </author>
-        <summary type="text"><![CDATA[再见，2026年]]></summary>
-    </entry>
-        <entry>
-        <title>One Sentence Builds a 3D World You Can Step Into, on a Single RTX 4090</title>
-        <id>189240</id>
-        <link href="https://www.huluohu.com/posts/3111/?utm_source=blogfinder" />
-        <published>2026-12-30T09:22:29+08:00</published>
-        <author>
-            <name>胡萝虎的博客</name>
-            <uri>https://www.huluohu.com</uri>
-        </author>
-        <summary type="text"><![CDATA[One Sentence Builds a 3D World You Can Step Into, on a Single RTX 4090]]></summary>
-    </entry>
-        <entry>
-        <title>🌍 一句话生成能走进去的3D世界，一张4090就能在本地跑</title>
-        <id>189241</id>
-        <link href="https://www.huluohu.com/posts/3109/?utm_source=blogfinder" />
-        <published>2026-12-30T09:21:08+08:00</published>
-        <author>
-            <name>胡萝虎的博客</name>
-            <uri>https://www.huluohu.com</uri>
-        </author>
-        <summary type="text"><![CDATA[🌍 一句话生成能走进去的3D世界，一张4090就能在本地跑]]></summary>
-    </entry>
-        <entry>
-        <title>收到一封可能涉嫌违反《广告法》的信 – 日常记事（二百二十五）</title>
-        <id>189246</id>
-        <link href="https://blog.2broear.com/weblog/30-12-2026_%e6%94%b6%e5%88%b0%e4%b8%80%e5%b0%81%e5%8f%af%e8%83%bd%e6%b6%89%e5%ab%8c%e8%bf%9d%e5%8f%8d%e3%80%8a%e5%b9%bf%e5%91%8a%e6%b3%95%e3%80%8b%e7%9a%84%e4%bf%a1-%e6%97%a5%e5%b8%b8%e8%ae%b0%e4%ba%8b?utm_source=blogfinder" />
-        <published>2026-12-30T09:19:27+08:00</published>
-        <author>
-            <name>2BROEAR</name>
-            <uri>https://blog.2broear.com</uri>
-        </author>
-        <summary type="text"><![CDATA[收到一封可能涉嫌违反《广告法》的信 – 日常记事（二百二十五）]]></summary>
-    </entry>
-        <entry>
-        <title>警惕赛博道场</title>
-        <id>189305</id>
-        <link href="https://jiangcl.com/5239?utm_source=blogfinder" />
-        <published>2026-12-30T09:18:58+08:00</published>
-        <author>
-            <name>蒙需</name>
-            <uri>https://jiangcl.com/</uri>
-        </author>
-        <summary type="text"><![CDATA[警惕赛博道场]]></summary>
-    </entry>
-        <entry>
-        <title>A Hacker Stole Code From Two Gemini Models Over Christmas, and Google Reported It to the SEC</title>
-        <id>189242</id>
-        <link href="https://www.huluohu.com/posts/3108/?utm_source=blogfinder" />
-        <published>2026-12-30T09:18:54+08:00</published>
-        <author>
-            <name>胡萝虎的博客</name>
-            <uri>https://www.huluohu.com</uri>
-        </author>
-        <summary type="text"><![CDATA[A Hacker Stole Code From Two Gemini Models Over Christmas, and Google Reported It to the SEC]]></summary>
-    </entry>
-        <entry>
-        <title>啊欧，后门植入文件的邮件通知来咯</title>
-        <id>189310</id>
-        <link href="https://chrison.cn/default/546.html?utm_source=blogfinder" />
-        <published>2026-12-30T09:10:38+08:00</published>
-        <author>
-            <name>目的地</name>
-            <uri>https://chrison.cn</uri>
-        </author>
-        <summary type="text"><![CDATA[啊欧，后门植入文件的邮件通知来咯]]></summary>
-    </entry>
-        <entry>
-        <title>26年12月总结-姐弟开始打架了~</title>
-        <id>189262</id>
-        <link href="https://blog.lichenghao.cn/article/bc75kgfnso93?utm_source=blogfinder" />
-        <published>2026-12-30T09:00:00+08:00</published>
-        <author>
-            <name>故事的程序猿</name>
-            <uri>https://blog.lichenghao.cn</uri>
-        </author>
-        <summary type="text"><![CDATA[26年12月总结-姐弟开始打架了~]]></summary>
-    </entry>
-        <entry>
-        <title>给网站增加点乐趣：嵌入式涂鸦画板发布啦！</title>
-        <id>189233</id>
-        <link href="https://suiyan.cc/blog/20261230085032?utm_source=blogfinder" />
-        <published>2026-12-30T08:50:32+08:00</published>
-        <author>
-            <name>碎言博客</name>
-            <uri>https://suiyan.cc</uri>
-        </author>
-        <summary type="text"><![CDATA[给网站增加点乐趣：嵌入式涂鸦画板发布啦！]]></summary>
-    </entry>
-        <entry>
-        <title>2026读书记录</title>
-        <id>189277</id>
-        <link href="https://pewae.com/2026/12/2026-reading-record.html?utm_source=blogfinder" />
-        <published>2026-12-30T08:35:49+08:00</published>
-        <author>
-            <name>破袜子</name>
-            <uri>https://pewae.com</uri>
-        </author>
-        <summary type="text"><![CDATA[2026读书记录]]></summary>
-    </entry>
-        <entry>
-        <title>给 WorkBuddy 装上操作系统</title>
-        <id>189268</id>
-        <link href="https://lawtee.com/article/workbuddy-muse-os/?utm_source=blogfinder" />
-        <published>2026-12-30T08:13:46+08:00</published>
-        <author>
-            <name>老 T 博客</name>
-            <uri>https://lawtee.com</uri>
-        </author>
-        <summary type="text"><![CDATA[给 WorkBuddy 装上操作系统]]></summary>
-    </entry>
-        <entry>
-        <title>医嘱</title>
-        <id>189266</id>
-        <link href="https://www.seis-jun.xyz/blog/2026-12-30-lose.html?utm_source=blogfinder" />
-        <published>2026-12-30T08:00:43+08:00</published>
-        <author>
-            <name>SEISAMUSE</name>
-            <uri>https://www.seis-jun.xyz/</uri>
-        </author>
-        <summary type="text"><![CDATA[医嘱]]></summary>
-    </entry>
-        <entry>
-        <title>写给一个月前的独立开发者</title>
-        <id>189581</id>
-        <link href="https://explorenote.com/zh/blog/letters-to-indie-before-one-month/?utm_source=blogfinder" />
-        <published>2026-12-30T08:00:00+08:00</published>
-        <author>
-            <name>ExploreNote</name>
-            <uri>https://explorenote.com/zh/</uri>
-        </author>
-        <summary type="text"><![CDATA[写给一个月前的独立开发者]]></summary>
-    </entry>
-        <entry>
-        <title>2026 年概览</title>
-        <id>189447</id>
-        <link href="https://elizen.me/posts/2026/12/2026-overview/?utm_source=blogfinder" />
-        <published>2026-12-30T08:00:00+08:00</published>
-        <author>
-            <name>Elizen</name>
-            <uri>https://elizen.me</uri>
-        </author>
-        <summary type="text"><![CDATA[2026 年概览]]></summary>
-    </entry>
-        <entry>
-        <title>满树粉花，一天两簸箕</title>
-        <id>189387</id>
-        <link href="https://blog.samoye.bond/posts/blossom-tower/?utm_source=blogfinder" />
-        <published>2026-12-30T08:00:00+08:00</published>
-        <author>
-            <name>余白</name>
-            <uri>https://blog.samoye.bond</uri>
-        </author>
-        <summary type="text"><![CDATA[满树粉花，一天两簸箕]]></summary>
-    </entry>
-        <entry>
-        <title>为了不再害羞—友链交换系统的重新设计</title>
-        <id>189315</id>
-        <link href="https://nalanyinyun.work/posts/linkexchange/?utm_source=blogfinder" />
-        <published>2026-12-30T08:00:00+08:00</published>
-        <author>
-            <name>Nalanyinyun&#039;s Library</name>
-            <uri>https://nalanyinyun.work</uri>
-        </author>
-        <summary type="text"><![CDATA[为了不再害羞—友链交换系统的重新设计]]></summary>
-    </entry>
-        <entry>
-        <title>诡异的汇率剧烈波动</title>
-        <id>189313</id>
-        <link href="https://ddbzhou.com/post/guiyidehuilvbodong/?utm_source=blogfinder" />
-        <published>2026-12-30T08:00:00+08:00</published>
-        <author>
-            <name>兜兜爸投资笔记</name>
-            <uri>https://ddbzhou.com</uri>
-        </author>
-        <summary type="text"><![CDATA[诡异的汇率剧烈波动]]></summary>
-    </entry>
-        <entry>
-        <title>2026 年度回顧之一：為自己寫的（軟體／文字）</title>
-        <id>189311</id>
-        <link href="https://pjwu.me/writing/2026-review-personal-software-and-writing/?utm_source=blogfinder" />
-        <published>2026-12-30T08:00:00+08:00</published>
-        <author>
-            <name>Pin 起來</name>
-            <uri>https://pjwu.me</uri>
-        </author>
-        <summary type="text"><![CDATA[2026 年度回顧之一：為自己寫的（軟體／文字）]]></summary>
-    </entry>
-        <entry>
-        <title>如何把一亿个方块装进手机浏览器</title>
-        <id>189309</id>
-        <link href="https://www.bmpi.dev/dev/how-many-minecraft-blocks-can-a-mobile-browser-render/?utm_source=blogfinder" />
-        <published>2026-12-30T08:00:00+08:00</published>
-        <author>
-            <name>构建我的被动收入</name>
-            <uri>https://www.bmpi.dev</uri>
-        </author>
-        <summary type="text"><![CDATA[如何把一亿个方块装进手机浏览器]]></summary>
-    </entry>
-        <entry>
-        <title>2026 年终总结：美丽新世界</title>
-        <id>189294</id>
-        <link href="https://lutaonan.com/blog/2026-summary?utm_source=blogfinder" />
-        <published>2026-12-30T08:00:00+08:00</published>
-        <author>
-            <name>Randy&#039;s Blog</name>
-            <uri>https://lutaonan.com</uri>
-        </author>
-        <summary type="text"><![CDATA[2026 年终总结：美丽新世界]]></summary>
-    </entry>
-        <entry>
-        <title>潘多拉</title>
-        <id>189229</id>
-        <link href="https://www.seis-jun.xyz/blog/2026-12-30-pandora.html?utm_source=blogfinder" />
-        <published>2026-12-30T07:40:43+08:00</published>
-        <author>
-            <name>SEISAMUSE</name>
-            <uri>https://www.seis-jun.xyz/</uri>
-        </author>
-        <summary type="text"><![CDATA[潘多拉]]></summary>
-    </entry>
-        <entry>
-        <title>她知道你喜欢她</title>
-        <id>189252</id>
-        <link href="https://d-d.design/single/20773?utm_source=blogfinder" />
-        <published>2026-12-30T06:59:28+08:00</published>
-        <author>
-            <name>孤斗</name>
-            <uri>https://d-d.design</uri>
-        </author>
-        <summary type="text"><![CDATA[她知道你喜欢她]]></summary>
     </entry>
     </feed>
